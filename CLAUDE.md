@@ -37,5 +37,5 @@ Analyses top Polymarket wallets (90-day window), builds a static dashboard, and 
 - `risk-reviewer`: read-only reviewer for TP/SL math, breakout logic, and live-order gating. Run it after any change to `agent.js`, `trigger.js` or `price.js`.
 
 ## Hooks (`.claude/`)
-- `guard.js` (PreToolUse): denies access to secrets/keypairs, denies live Jupiter order submission unless `VOLHAWK_ALLOW_LIVE=1`, asks before an edit adds a `submitOrder(` call.
+- `guard.js` (PreToolUse): denies Read/Edit/Write on secrets/keypairs and shell commands that actually read, copy, stage or write them (merely mentioning a name in echo/heredoc/commit text is fine), denies live Jupiter order submission unless `VOLHAWK_ALLOW_LIVE=1`, asks before an edit adds a `submitOrder(` call. Tests: `node .claude/hooks/guard.test.js`. Re-run them after changing the guard.
 - `check-syntax.js` (PostToolUse): runs `node --check` on edited `.js` files.
