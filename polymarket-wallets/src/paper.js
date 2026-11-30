@@ -24,6 +24,11 @@ const MAX_WINDOW_H = Math.max(...ALL_STRATEGIES.filter((s) => s.consensus).map((
 
 export const PAPER_STRATEGIES = [...STRATEGIES.filter((s) => !s.select.all && s.paper !== false), ...PAPER_VARIANTS].map((s) => s.id);
 export const SIZINGS = ['flat', 'sized', 'pct'];
+/** Extra flat-stake books for chosen strategies: the same signals at a bigger fixed bet, each with its own wallet. */
+export const FLAT_STAKES = { flat50: 50 };
+const EXTRA_SIZINGS = { consensus4: ['flat50'] };
+/** Wallet size for a sizing. A $50 book starts with $1,250 so it has the same 25-bet cushion as $20 on $500. */
+export const bankrollFor = (sizing, bankroll) => (FLAT_STAKES[sizing] ? Math.round(bankroll * FLAT_STAKES[sizing] / 20) : bankroll);
 
 /** Esports markets, by title or by the event slug's game prefix (e.g. "cs2-furia-faze-…", "lol-dk-blg-…"). */
 const ESPORTS_TITLE = /\b(LoL|League of Legends|Dota ?2?|CS2|CS:GO|Counter-Strike|Valorant|Overwatch|Rocket League|e-?sports?|Call of Duty|Rainbow Six|StarCraft|Mobile Legends|Honor of Kings|PUBG)\b/i;
@@ -48,9 +53,9 @@ export const isEsports = (m) => ESPORTS_TITLE.test(m.title || '') || ESPORTS_SLU
  * $10-$50, or (for strategies with pctOfWallet) a fixed share of the wallet's current value.
  */
 export const bookId = (strategy, sizing) => (sizing === 'flat' ? strategy : `${strategy}-${sizing}`);
-export const sizingsFor = (id) => { const s = strategyOf(id); return s?.sizings || (s?.pctOfWallet ? SIZINGS : SIZINGS.filter((z) => z !== 'pct')); };
+export const sizingsFor = (id) => { const s = strategyOf(id); return [...(s?.sizings || (s?.pctOfWallet ? SIZINGS : SIZINGS.filter((z) => z !== 'pct'))), ...(EXTRA_SIZINGS[id] || [])]; };
 export const PAPER_BOOKS = PAPER_STRATEGIES.flatMap((id) => sizingsFor(id).map((z) => bookId(id, z)));
-export const splitBook = (b) => { const m = String(b).match(/^(.*?)-(sized|pct)$/); return m ? { strategy: m[1], sizing: m[2] } : { strategy: String(b), sizing: 'flat' }; };
+export const splitBook = (b) => { const m = String(b).match(/^(.*?)-(sized|pct|flat50)$/); return m ? { strategy: m[1], sizing: m[2] } : { strategy: String(b), sizing: 'flat' }; };
 
 /** A wallet's current value: cash plus open bets at their latest price (cost if never priced). */
 export function bookEquity(state, book) {
@@ -70,6 +75,7 @@ export function pctStake(equity, cash, pct, { min = 5, maxShare = 0.1 } = {}) {
  */
 export function stakeFor(sizing, buyUsd, typicalUsd, { stake = 20, base = 10, max = 50 } = {}) {
   if (sizing === 'flat') return stake;
+  if (FLAT_STAKES[sizing]) return FLAT_STAKES[sizing];
   const ratio = typicalUsd > 0 ? buyUsd / typicalUsd : 1;
   return Math.round(Math.min(max, Math.max(base, base * ratio)));
 }
@@ -89,7 +95,8 @@ export function ensureBooks(state, bankroll) {
     const ps = state.positions.filter((p) => (p.book || p.strategy) === b);
     const spent = ps.reduce((s, p) => s + p.cost, 0);
     const paidBack = ps.filter((p) => p.status !== 'open').reduce((s, p) => s + p.shares * (p.exit ?? 0), 0);
-    state.books[b] = { start: bankroll, cash: bankroll - spent + paidBack };
+    const start = bankrollFor(splitBook(b).sizing, bankroll);
+    state.books[b] = { start, cash: start - spent + paidBack };
   }
   for (const p of state.positions) { if (!p.book) p.book = p.strategy; if (!p.sizing) p.sizing = splitBook(p.book).sizing; }
   return state.books;

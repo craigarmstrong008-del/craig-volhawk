@@ -4,7 +4,7 @@ import http from 'node:http';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { fillFromBook, decide, emptyState, summarizePaper, stakeFor, ensureBooks, bookCheck, PAPER_BOOKS, typicalBuy, recordError, pctStake, bookEquity, splitBook, isEsports, PAPER_STRATEGIES, parseGameStart } from '../src/paper.js';
+import { fillFromBook, decide, emptyState, summarizePaper, stakeFor, ensureBooks, bookCheck, PAPER_BOOKS, typicalBuy, recordError, pctStake, bookEquity, splitBook, bankrollFor, isEsports, PAPER_STRATEGIES, parseGameStart } from '../src/paper.js';
 
 test('fills walk the order book', () => {
   const asks = [{ price: 0.5, size: 10 }, { price: 0.6, size: 100 }];
@@ -266,4 +266,17 @@ test('game start times parse from Gamma formats', () => {
   assert.equal(parseGameStart({ question: 'Will X win the election?' }), null, 'non-sports market has no game time');
   assert.equal(parseGameStart({ gameStartTime: 'TBD' }), null);
   assert.ok(PAPER_BOOKS.includes('consensus-pregame') && !PAPER_BOOKS.includes('consensus-pregame-sized'));
+});
+
+test('consensus4 also runs a flat $50 book with a $1,250 wallet', () => {
+  assert.ok(PAPER_BOOKS.includes('consensus4-flat50'));
+  assert.ok(!PAPER_BOOKS.includes('consensus-flat50'), 'only consensus4 gets the $50 book');
+  assert.deepEqual(splitBook('consensus4-flat50'), { strategy: 'consensus4', sizing: 'flat50' });
+  assert.equal(stakeFor('flat50', 99999, 100), 50);
+  assert.equal(bankrollFor('flat50', 500), 1250);
+  assert.equal(bankrollFor('flat', 500), 500);
+  const st = emptyState(20);
+  ensureBooks(st, 500);
+  assert.deepEqual(st.books['consensus4-flat50'], { start: 1250, cash: 1250 });
+  assert.equal(st.books.consensus4.start, 500);
 });

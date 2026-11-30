@@ -2,12 +2,12 @@
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const NAMES = { top20: 'Copy the top 20', slow20: 'Slow top 20', consensus: 'Consensus of 3+', consensus4: 'Consensus of 4+', 'consensus-noesports': 'Consensus 3+, no esports', 'consensus-limit': 'Consensus 3+, limit at their price', 'consensus-fast': 'Consensus 3+ within 1 hour', 'consensus-pregame': 'Consensus 3+, before the game only', fade20: 'Fade the bottom 20 (retired)' };
-  const baseOf = (book) => String(book || '').replace(/-(sized|pct)$/, '');
-  const sizingOf = (book) => (/-pct$/.test(String(book || '')) ? 'pct' : /-sized$/.test(String(book || '')) ? 'sized' : 'flat');
+  const baseOf = (book) => String(book || '').replace(/-(sized|pct|flat50)$/, '');
+  const sizingOf = (book) => (/-pct$/.test(String(book || '')) ? 'pct' : /-sized$/.test(String(book || '')) ? 'sized' : /-flat50$/.test(String(book || '')) ? 'flat50' : 'flat');
   const isSized = (book) => sizingOf(book) === 'sized';
-  const SIZING_LABEL = { flat: 'Flat $20', sized: 'By conviction', pct: '3% of wallet' };
+  const SIZING_LABEL = { flat: 'Flat $20', flat50: 'Flat $50', sized: 'By conviction', pct: '3% of wallet' };
   const name = (id) => NAMES[baseOf(id)] || baseOf(id);
-  const bookName = (book) => `${name(book)} · ${({ flat: 'flat $20', sized: 'sized', pct: '3% of wallet' })[sizingOf(book)]}`;
+  const bookName = (book) => `${name(book)} · ${({ flat: 'flat $20', flat50: 'flat $50', sized: 'sized', pct: '3% of wallet' })[sizingOf(book)]}`;
   const bookOf = (p) => p.book || p.strategy;
   const usd = (x) => `${x < 0 ? '−' : ''}$${Math.abs(x).toFixed(2)}`;
   const signed = (x) => (x == null ? '—' : `<span class="${x > 0.005 ? 'up' : x < -0.005 ? 'down' : ''}">${x > 0.005 ? '+' : ''}${usd(x)}</span>`);
@@ -66,13 +66,13 @@
     status.hidden = false;
     status.className = `pill ${fresh ? 'live' : 'idle'}`;
     status.textContent = checksFailing ? 'Agent can’t read new trades' : fresh ? 'Agent running' : 'Agent between runs';
-    $('#meta').textContent = `Updated ${ago(P.updatedAt)} · each book has a $${P.bankroll || 500} paper wallet · checks for new results every minute`;
+    $('#meta').textContent = `Updated ${ago(P.updatedAt)} · each book has a $${P.bankroll || 500} paper wallet ($${Math.round((P.bankroll || 500) * 2.5)} for flat $50) · checks for new results every minute`;
 
     const books = Object.keys(P.summary);
     const strategies = [...new Set(books.map(baseOf))];
     const chip = (attr, val, cur, label) => `<button type="button" data-${attr}="${esc(val)}" aria-pressed="${cur === val}">${esc(label)}</button>`;
     $('#chips').innerHTML = ['all', ...strategies].map((id) => chip('f', id, filter, id === 'all' ? 'All strategies' : name(id))).join('')
-      + '<span class="chip-gap"></span>' + [['all', 'All sizes'], ['flat', 'Flat $20'], ['sized', 'Sized $10–50'], ['pct', '3% of wallet']].map(([v, l]) => chip('z', v, sizing, l)).join('');
+      + '<span class="chip-gap"></span>' + [['all', 'All sizes'], ['flat', 'Flat $20'], ['flat50', 'Flat $50'], ['sized', 'Sized $10–50'], ['pct', '3% of wallet']].map(([v, l]) => chip('z', v, sizing, l)).join('');
     $('#chips').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
       if (b.dataset.f) filter = b.dataset.f; else sizing = b.dataset.z;
       shown.open = shown.settled = 30;
@@ -91,7 +91,7 @@
 
     const tile = (l, v, s) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
     $('#kpis').innerHTML = [
-      tile(rows.length > 1 ? `Paper wallets (${rows.length} × $${P.bankroll || 500})` : 'Paper wallet', `$${equity.toFixed(2)}`, start ? `${signed(equity - start)} (${pct(equity / start - 1)}) · started at $${start.toFixed(0)}` : ''),
+      tile(rows.length > 1 ? `Paper wallets (${rows.length})` : 'Paper wallet', `$${equity.toFixed(2)}`, start ? `${signed(equity - start)} (${pct(equity / start - 1)}) · started at $${start.toFixed(0)}` : ''),
       tile('Settled profit', signed(realised), staked ? `${pct(realised / staked)} on $${staked.toFixed(0)} staked` : 'nothing settled yet'),
       tile('Open bets', String(sum('open')), `$${sum('openCost').toFixed(0)} staked · now ${signed(sum('unrealised'))}`),
       tile('Won', settledN ? `${won} of ${settledN}` : '—', settledN ? `${Math.round((100 * won) / settledN)}% of settled bets` : `${sum('bets')} bets so far`),
