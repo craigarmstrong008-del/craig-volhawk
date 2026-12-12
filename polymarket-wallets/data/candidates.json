@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797032240,
+  "generatedAt": 1797113839,
   "days": 90,
   "wallets": [
     {
@@ -59,15 +59,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 3,
-          "pnl": 5610304.461771114,
-          "vol": 7501414.997237828
+          "pnl": 5512985.29937854,
+          "vol": 7278771.522584866
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 14,
-          "pnl": 1338648.7553832305,
-          "vol": 1048116.3304400027
+          "rank": 15,
+          "pnl": 1386193.491912743,
+          "vol": 959391.1410970003
         }
       ]
     },
@@ -95,43 +95,6 @@
       ]
     },
     {
-      "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-      "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 5,
-          "pnl": 4454247.899514392,
-          "vol": 199453278.53720006
-        },
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 2,
-          "pnl": 4454247.899514392,
-          "vol": 199453278.53720006
-        },
-        {
-          "timePeriod": "ALL",
-          "orderBy": "PNL",
-          "rank": 6,
-          "pnl": 9345922.960032,
-          "vol": 1593845271.8266807
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 34,
-          "pnl": 688187.4755440699,
-          "vol": 51067006.650632024
-        }
-      ]
-    },
-    {
       "address": "0x6416a609ae12aa91f724047493f4e5cf705170a8",
       "name": "0x6416a609ae12aa91f724047493f4e5cf705170a8",
       "xUsername": "",
@@ -141,7 +104,7 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 6,
+          "rank": 5,
           "pnl": 4320000,
           "vol": 0
         },
@@ -164,7 +127,7 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 6,
+          "rank": 5,
           "pnl": 4320000,
           "vol": 0
         },
@@ -174,6 +137,43 @@
           "rank": 4,
           "pnl": 4320000,
           "vol": 0
+        }
+      ]
+    },
+    {
+      "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+      "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 7,
+          "pnl": 4295045.167286819,
+          "vol": 197910300.37939116
+        },
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 2,
+          "pnl": 4295045.167286819,
+          "vol": 197910300.37939116
+        },
+        {
+          "timePeriod": "ALL",
+          "orderBy": "PNL",
+          "rank": 6,
+          "pnl": 9461060.900291,
+          "vol": 1597918102.9037108
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 14,
+          "pnl": 1863055.9031863725,
+          "vol": 47206989.63658002
         }
       ]
     },
@@ -257,82 +257,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 11,
-          "pnl": 2525966.0661527724,
+          "pnl": 2602395.4652780383,
           "vol": 21728.8
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 15,
-          "pnl": 1192571.2461219607,
+          "rank": 16,
+          "pnl": 1217792.573922519,
           "vol": 815.12
-        }
-      ]
-    },
-    {
-      "address": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
-      "name": "keeptheblueflagflyinghigh",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 12,
-          "pnl": 2230567.34721216,
-          "vol": 151047475.3880345
-        },
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 3,
-          "pnl": 2230567.34721216,
-          "vol": 151047475.3880345
-        },
-        {
-          "timePeriod": "ALL",
-          "orderBy": "PNL",
-          "rank": 63,
-          "pnl": 2425695.199315,
-          "vol": 199698762.31087375
-        }
-      ]
-    },
-    {
-      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-      "name": "fantasy7788",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 13,
-          "pnl": 2198986.928694,
-          "vol": 55224584.84018202
-        },
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 13,
-          "pnl": 2198986.928694,
-          "vol": 55224584.84018202
-        },
-        {
-          "timePeriod": "ALL",
-          "orderBy": "PNL",
-          "rank": 78,
-          "pnl": 2120041.551553,
-          "vol": 75791543.73011605
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 41,
-          "pnl": 412531.22880846506,
-          "vol": 8164074.202109002
         }
       ]
     },
@@ -346,7 +279,7 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 14,
+          "rank": 12,
           "pnl": 2160000,
           "vol": 0
         },
@@ -369,7 +302,7 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 14,
+          "rank": 12,
           "pnl": 2160000,
           "vol": 0
         },
@@ -392,7 +325,7 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 14,
+          "rank": 12,
           "pnl": 2160000,
           "vol": 0
         },
@@ -415,7 +348,7 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 14,
+          "rank": 12,
           "pnl": 2160000,
           "vol": 0
         },
@@ -438,7 +371,7 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 14,
+          "rank": 12,
           "pnl": 2160000,
           "vol": 0
         },
@@ -452,6 +385,36 @@
       ]
     },
     {
+      "address": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
+      "name": "keeptheblueflagflyinghigh",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 17,
+          "pnl": 2083968.2320761187,
+          "vol": 148728502.4345855
+        },
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 3,
+          "pnl": 2083968.2320761187,
+          "vol": 148728502.4345855
+        },
+        {
+          "timePeriod": "ALL",
+          "orderBy": "PNL",
+          "rank": 69,
+          "pnl": 2275313.524838,
+          "vol": 202207408.29109892
+        }
+      ]
+    },
+    {
       "address": "0x629c2844d5c0e36774a67fe10dcd43ca31a76c01",
       "name": "CoffeeDespiser",
       "xUsername": "",
@@ -461,39 +424,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 19,
-          "pnl": 1896122.005816164,
+          "rank": 18,
+          "pnl": 1892171.0490285696,
           "vol": 393799.249133
-        }
-      ]
-    },
-    {
-      "address": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "name": "Flaznorp",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 20,
-          "pnl": 1871497.699973208,
-          "vol": 305728540.5296376
-        },
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 1,
-          "pnl": 1871497.699973208,
-          "vol": 305728540.5296376
-        },
-        {
-          "timePeriod": "ALL",
-          "orderBy": "PNL",
-          "rank": 47,
-          "pnl": 3457967.341381,
-          "vol": 821045115.5057843
         }
       ]
     },
@@ -507,16 +440,99 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 21,
-          "pnl": 1777915.0939830565,
-          "vol": 25142581.09248504
+          "rank": 19,
+          "pnl": 1723205.1607363438,
+          "vol": 25146689.741462003
         },
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 38,
-          "pnl": 1777915.0939830565,
-          "vol": 25142581.09248504
+          "pnl": 1723205.1607363438,
+          "vol": 25146689.741462003
+        }
+      ]
+    },
+    {
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "name": "fantasy7788",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 20,
+          "pnl": 1578817.077172778,
+          "vol": 54945315.066997044
+        },
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 14,
+          "pnl": 1578817.077172778,
+          "vol": 54945315.066997044
+        },
+        {
+          "timePeriod": "ALL",
+          "orderBy": "PNL",
+          "rank": 96,
+          "pnl": 1775372.024495,
+          "vol": 76903769.69574504
+        }
+      ]
+    },
+    {
+      "address": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+      "name": "surfandturf",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 21,
+          "pnl": 1381448.1251207278,
+          "vol": 24638540.29000998
+        },
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 39,
+          "pnl": 1381448.1251207278,
+          "vol": 24638540.29000998
+        }
+      ]
+    },
+    {
+      "address": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+      "name": "Flaznorp",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 22,
+          "pnl": 1321268.060040097,
+          "vol": 319182307.0656813
+        },
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 1,
+          "pnl": 1321268.060040097,
+          "vol": 319182307.0656813
+        },
+        {
+          "timePeriod": "ALL",
+          "orderBy": "PNL",
+          "rank": 38,
+          "pnl": 3869449.642119,
+          "vol": 837919178.9564493
         }
       ]
     },
@@ -530,46 +546,16 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 22,
-          "pnl": 1508349.1117117354,
-          "vol": 22414649.532516923
-        },
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 43,
-          "pnl": 1508349.1117117354,
-          "vol": 22414649.532516923
-        }
-      ]
-    },
-    {
-      "address": "0xe40ecff63ec661d218a86c048186ac83389a9770",
-      "name": "lllllllIlll",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
           "rank": 23,
-          "pnl": 1377770.5073231389,
-          "vol": 19175397.329850998
+          "pnl": 1269998.7805834943,
+          "vol": 22230216.679635003
         },
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 48,
-          "pnl": 1377770.5073231389,
-          "vol": 19175397.329850998
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 35,
-          "pnl": 673596.339934,
-          "vol": 4356960.588948
+          "rank": 44,
+          "pnl": 1269998.7805834943,
+          "vol": 22230216.679635003
         }
       ]
     },
@@ -584,21 +570,21 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 24,
-          "pnl": 1207103.4658291568,
-          "vol": 44915327.673456
+          "pnl": 1268000.8396441785,
+          "vol": 44776301.270233005
         },
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 18,
-          "pnl": 1207103.4658291568,
-          "vol": 44915327.673456
+          "rank": 19,
+          "pnl": 1268000.8396441785,
+          "vol": 44776301.270233005
         }
       ]
     },
     {
-      "address": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-      "name": "surfandturf",
+      "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+      "name": "robloxgamblemaster-2008-10-18",
       "xUsername": "",
       "verified": false,
       "profileImage": "",
@@ -607,15 +593,68 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 25,
-          "pnl": 1189244.8613157868,
-          "vol": 24559129.31388197
+          "pnl": 1235854.800125108,
+          "vol": 69347225.44212702
         },
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 39,
-          "pnl": 1189244.8613157868,
-          "vol": 24559129.31388197
+          "rank": 7,
+          "pnl": 1235854.800125108,
+          "vol": 69347225.44212702
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 42,
+          "pnl": 405796.9428660839,
+          "vol": 12844764.790485
+        }
+      ]
+    },
+    {
+      "address": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
+      "name": "GetsOnBase",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-10109476-8b7785f1-44e6-408e-968b-56ee9e97b052.png",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 26,
+          "pnl": 1192347.1101099995,
+          "vol": 3841709.786809
+        }
+      ]
+    },
+    {
+      "address": "0xe40ecff63ec661d218a86c048186ac83389a9770",
+      "name": "lllllllIlll",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 27,
+          "pnl": 1171269.0290949987,
+          "vol": 19019837.582154006
+        },
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 49,
+          "pnl": 1171269.0290949987,
+          "vol": 19019837.582154006
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 36,
+          "pnl": 744337.3746470005,
+          "vol": 3657636.514089999
         }
       ]
     },
@@ -629,14 +668,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 26,
+          "rank": 28,
           "pnl": 1170000.633733,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 16,
+          "rank": 18,
           "pnl": 1170000.633733,
           "vol": 0
         }
@@ -652,14 +691,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 27,
+          "rank": 29,
           "pnl": 1170000.188686,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 17,
+          "rank": 19,
           "pnl": 1170000.188686,
           "vol": 0
         }
@@ -675,39 +714,23 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 28,
-          "pnl": 1141157.8926822948,
-          "vol": 19396869.434479017
+          "rank": 30,
+          "pnl": 1125673.91740663,
+          "vol": 19209522.063641015
         },
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 47,
-          "pnl": 1141157.8926822948,
-          "vol": 19396869.434479017
+          "pnl": 1125673.91740663,
+          "vol": 19209522.063641015
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 37,
-          "pnl": 483196.71748554526,
-          "vol": 6813895.045162999
-        }
-      ]
-    },
-    {
-      "address": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
-      "name": "GetsOnBase",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-10109476-8b7785f1-44e6-408e-968b-56ee9e97b052.png",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 29,
-          "pnl": 1124511.4096099997,
-          "vol": 3717318.1403399995
+          "rank": 98,
+          "pnl": 377493.6724398338,
+          "vol": 5976784.486734999
         }
       ]
     },
@@ -721,14 +744,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -744,14 +767,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -767,14 +790,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -790,14 +813,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -813,14 +836,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -836,14 +859,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -859,14 +882,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -882,14 +905,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -905,14 +928,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -928,14 +951,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -951,14 +974,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -974,14 +997,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -997,14 +1020,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -1020,14 +1043,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -1043,14 +1066,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 30,
+          "rank": 31,
           "pnl": 1080000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 18,
+          "rank": 20,
           "pnl": 1080000,
           "vol": 0
         }
@@ -1066,16 +1089,46 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 45,
-          "pnl": 1010557.4631182648,
-          "vol": 5685015.971482002
+          "rank": 46,
+          "pnl": 1008225.3336323064,
+          "vol": 5647721.49769
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 36,
-          "pnl": 525209.8263277799,
-          "vol": 2123966.9931030003
+          "rank": 37,
+          "pnl": 543726.71543947,
+          "vol": 2008655.0252300003
+        }
+      ]
+    },
+    {
+      "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
+      "name": "0x1a5c09d9a082aAF2A543b1Fc7bCE36c41dD8a375-1774116788380",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 47,
+          "pnl": 994104.2177559994,
+          "vol": 18921661.878546
+        },
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 50,
+          "pnl": 994104.2177559994,
+          "vol": 18921661.878546
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 17,
+          "pnl": 1192059.6452399993,
+          "vol": 11457181.757677998
         }
       ]
     },
@@ -1089,23 +1142,23 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 46,
-          "pnl": 991064.5997014295,
-          "vol": 31332329.35517297
+          "rank": 48,
+          "pnl": 993191.7218040607,
+          "vol": 31440214.695985984
         },
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 24,
-          "pnl": 991064.5997014295,
-          "vol": 31332329.35517297
+          "rank": 25,
+          "pnl": 993191.7218040607,
+          "vol": 31440214.695985984
         },
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 73,
-          "pnl": 2219008.470702,
-          "vol": 249693728.02106437
+          "rank": 71,
+          "pnl": 2256442.8622370004,
+          "vol": 250088235.37635434
         }
       ]
     },
@@ -1119,9 +1172,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 47,
-          "pnl": 986828.0349618539,
-          "vol": 7157611.057489999
+          "rank": 49,
+          "pnl": 957430.1711772726,
+          "vol": 7043820.990979999
         }
       ]
     },
@@ -1135,14 +1188,14 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 48,
+          "rank": 50,
           "pnl": 950000,
           "vol": 0
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 33,
+          "rank": 35,
           "pnl": 950000,
           "vol": 0
         }
@@ -1158,46 +1211,23 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 49,
+          "rank": 51,
           "pnl": 932222.2117289999,
-          "vol": 4049258.7650899994
+          "vol": 4049258.76509
         },
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
           "rank": 30,
           "pnl": 4397934.960629,
-          "vol": 32443921.343498003
+          "vol": 32443921.343498
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 39,
+          "rank": 40,
           "pnl": 448232.53998799995,
           "vol": 1214466.259986
-        }
-      ]
-    },
-    {
-      "address": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
-      "name": "chubbytoro",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 50,
-          "pnl": 926069.7644057903,
-          "vol": 12822705.889886003
-        },
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 75,
-          "pnl": 926069.7644057903,
-          "vol": 12822705.889886003
         }
       ]
     },
@@ -1211,639 +1241,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 51,
-          "pnl": 920963.3168103945,
-          "vol": 8845840.531054003
-        }
-      ]
-    },
-    {
-      "address": "0xc023bee917480fed315d186a7b223f33c09a0fe8",
-      "name": "0xc023bee917480fed315d186a7b223f33c09a0fe8-1793567845085",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
           "rank": 52,
-          "pnl": 829230.2664946555,
-          "vol": 68782.528979
-        }
-      ]
-    },
-    {
-      "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
-      "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 53,
-          "pnl": 774884.071847,
-          "vol": 13821283.939664997
-        },
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 67,
-          "pnl": 774884.071847,
-          "vol": 13821283.939664997
-        }
-      ]
-    },
-    {
-      "address": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
-      "name": "roshanMVP1",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 54,
-          "pnl": 757774.2843525592,
-          "vol": 5243183.897774014
-        }
-      ]
-    },
-    {
-      "address": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-      "name": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 55,
-          "pnl": 754831.47450694,
-          "vol": 425997.18425600184
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 51,
-          "pnl": 395642.391240375,
-          "vol": 68509.16604899992
-        }
-      ]
-    },
-    {
-      "address": "0xcc39a528488e411b39dee53befcecc7a94768a77",
-      "name": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 56,
-          "pnl": 746054.0276904352,
-          "vol": 404729.8063750005
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 45,
-          "pnl": 395986.13389700005,
-          "vol": 61891.65901599996
-        }
-      ]
-    },
-    {
-      "address": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-      "name": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 57,
-          "pnl": 741481.03448813,
-          "vol": 381180.7545640002
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 43,
-          "pnl": 396901.54287312494,
-          "vol": 57068.94791799999
-        }
-      ]
-    },
-    {
-      "address": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-      "name": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 58,
-          "pnl": 733337.9678897451,
-          "vol": 375881.49877000134
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 47,
-          "pnl": 395817.567223,
-          "vol": 59549.00814799991
-        }
-      ]
-    },
-    {
-      "address": "0xda4ef96fbd1fccbd0d1f6b658011a3e6ff1d01e2",
-      "name": "0xB01126aFfC7191607479d542C3F953A4C18115Fb-1779887208441",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 59,
-          "pnl": 729924.43280135,
-          "vol": 358025.798103001
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 50,
-          "pnl": 395707.5715489999,
-          "vol": 52874.72290599998
-        }
-      ]
-    },
-    {
-      "address": "0x217d1e586fc68b4543753caf4cb84008a47f1851",
-      "name": "0xa07576c5a1f8EDf693d883EE4c5265d4F403857E-1779887213581",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 60,
-          "pnl": 729331.3985117051,
-          "vol": 360185.65590999974
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 54,
-          "pnl": 395343.0175541251,
-          "vol": 53089.12176
-        }
-      ]
-    },
-    {
-      "address": "0x3798bde457978af9aaf95a52de99853fafef9fb1",
-      "name": "0x72d15794cef9DD3171442A1CDa3084EB58e85a60-1779887246239",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 61,
-          "pnl": 716999.2812340951,
-          "vol": 339309.2737330005
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 63,
-          "pnl": 394405.308405,
-          "vol": 51799.14275100002
-        }
-      ]
-    },
-    {
-      "address": "0x61d77b3ccfae96843d8463501267a6d038955e00",
-      "name": "0x7328630eCf36cD83fFdC48Da3ffEdB89168cc581-1779887395743",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 62,
-          "pnl": 714727.0573893851,
-          "vol": 330914.43497000035
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 44,
-          "pnl": 396297.282071,
-          "vol": 43779.83805599999
-        }
-      ]
-    },
-    {
-      "address": "0x797ad2392ba98534582866b38338f17019710ca0",
-      "name": "0xA0657D2B591E35eE216c76ad1AdF8e9386b7F043-1779887388672",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 63,
-          "pnl": 710499.902504975,
-          "vol": 325097.4711669999
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 60,
-          "pnl": 394675.09262300003,
-          "vol": 47403.79007600001
-        }
-      ]
-    },
-    {
-      "address": "0x1f4ce554d7343db49c35e450df2643ca10bfacc4",
-      "name": "0x20e5e881c81fE92370d5841757AafF6332Ec1140-1779887383670",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 64,
-          "pnl": 708646.19595048,
-          "vol": 325445.150761
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 80,
-          "pnl": 393804.47602900007,
-          "vol": 47720.22865999999
-        }
-      ]
-    },
-    {
-      "address": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
-      "name": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 65,
-          "pnl": 707058.3308163099,
-          "vol": 314412.00584300107
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 49,
-          "pnl": 395728.09006399993,
-          "vol": 43008.613867000015
-        }
-      ]
-    },
-    {
-      "address": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
-      "name": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 66,
-          "pnl": 700481.045497605,
-          "vol": 302419.5648969998
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 68,
-          "pnl": 394243.925685,
-          "vol": 42263.730814
-        }
-      ]
-    },
-    {
-      "address": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-      "name": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 67,
-          "pnl": 697251.3991302748,
-          "vol": 286272.50575700006
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 89,
-          "pnl": 393377.747499,
-          "vol": 36656.4821
-        }
-      ]
-    },
-    {
-      "address": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-      "name": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 68,
-          "pnl": 695246.9815603101,
-          "vol": 293235.96247100044
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 85,
-          "pnl": 393604.108464,
-          "vol": 41744.220469
-        }
-      ]
-    },
-    {
-      "address": "0x2dda38b63bb9a3d005f77e3aa241737a94f23b34",
-      "name": "0x091E5Bb3B1e8239d734DC59647Ca87f0EbE149e0-1779887425700",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 69,
-          "pnl": 690647.7960905149,
-          "vol": 274614.0220129997
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 55,
-          "pnl": 395255.228771375,
-          "vol": 38345.865833999975
-        }
-      ]
-    },
-    {
-      "address": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
-      "name": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 70,
-          "pnl": 682295.3138131151,
-          "vol": 259595.00090699975
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 53,
-          "pnl": 395466.0950390001,
-          "vol": 35202.02791000002
-        }
-      ]
-    },
-    {
-      "address": "0x587050c6eae840a145e754ee4a0cd15bd071c95b",
-      "name": "0xf7098e5bF060edE0F074B0EF9196761A599Aa7Bf-1779887472295",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 71,
-          "pnl": 681263.15719351,
-          "vol": 253323.7543619998
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 48,
-          "pnl": 395793.57627499994,
-          "vol": 35026.82343599997
-        }
-      ]
-    },
-    {
-      "address": "0x30a8e8050c2733b0d0fe0055255a035c4b6ff7fc",
-      "name": "0xC84e712F3C47A7532BE17f758fE6Bd45695cA5D2-1779887461766",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 72,
-          "pnl": 680542.8802785199,
-          "vol": 266728.06004800013
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 92,
-          "pnl": 392397.48615400004,
-          "vol": 35788.76405999999
-        }
-      ]
-    },
-    {
-      "address": "0x8eeaccd25b7c0368d04bf207cb4b990107a55bc3",
-      "name": "0x6BE68b475d7B0f0382912C59A669B6C3E29339A0-1779887477443",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 73,
-          "pnl": 677049.3610254051,
-          "vol": 245090.82600299994
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 74,
-          "pnl": 393984.1142790001,
-          "vol": 35571.51927299998
-        }
-      ]
-    },
-    {
-      "address": "0x556401ae030c6b699b5613827fb72095ad5a924d",
-      "name": "0x3F7e03e23520fA94488aD1acd971894bC79823dD-1779887489748",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 74,
-          "pnl": 673958.999942885,
-          "vol": 231973.82084800018
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 46,
-          "pnl": 395882.56150799996,
-          "vol": 32574.41665599998
-        }
-      ]
-    },
-    {
-      "address": "0x7246868b2bef336829b633a78bc3c26ca2601e76",
-      "name": "0x619937c3b3bEEcE287d64D4703E7877D1a04B21F-1779887484700",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 75,
-          "pnl": 672704.3442937,
-          "vol": 231912.2056500002
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 56,
-          "pnl": 395020.77417,
-          "vol": 33224.30856
-        }
-      ]
-    },
-    {
-      "address": "0x0eaf251518f95c59e852921eb71ea4c8b34cdedd",
-      "name": "0x5E3d5AEbFEd18c0DDd51cBE65486e0CFfae91D4B-1779887497011",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 76,
-          "pnl": 663824.43746782,
-          "vol": 214944.23533400104
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 70,
-          "pnl": 394159.74671175005,
-          "vol": 32146.817630999987
-        }
-      ]
-    },
-    {
-      "address": "0xdf402a8b969d94a4cbb488094095b88f5f03c48b",
-      "name": "0x21d02104355B57AD1CAB8e779325cbfdDF16144a-1779887509314",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 77,
-          "pnl": 661924.6232831749,
-          "vol": 210439.20389700012
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 65,
-          "pnl": 394372.75570325006,
-          "vol": 29826.684887
-        }
-      ]
-    },
-    {
-      "address": "0xe6771c80481938a411b4abffa213aa7b078630e3",
-      "name": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 78,
-          "pnl": 661234.0906087902,
-          "vol": 208279.59850199998
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 78,
-          "pnl": 393841.0435656251,
-          "vol": 29526.26801400002
-        }
-      ]
-    },
-    {
-      "address": "0xe60400d88fe2faec170c5a2ce3ad2774cebd50d5",
-      "name": "0x110218dbA29f8A26B83e427BBC0453b7e9939652-1779887514454",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 79,
-          "pnl": 659072.2867474249,
-          "vol": 203984.20225299982
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 76,
-          "pnl": 393900.375656,
-          "vol": 30824.42347499999
+          "pnl": 899746.6821701191,
+          "vol": 8832887.932819007
         }
       ]
     },
@@ -1857,22 +1257,629 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 80,
-          "pnl": 658488.2904498723,
-          "vol": 36463424.983149976
+          "rank": 53,
+          "pnl": 899709.5323786393,
+          "vol": 35356108.674465954
         },
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 21,
-          "pnl": 658488.2904498723,
-          "vol": 36463424.983149976
+          "pnl": 899709.5323786393,
+          "vol": 35356108.674465954
         }
       ]
     },
     {
-      "address": "0xc1b5f266564e6d4907cf84bdf5a8f91621ef5d85",
-      "name": "kaxel78",
+      "address": "0xc023bee917480fed315d186a7b223f33c09a0fe8",
+      "name": "0xc023bee917480fed315d186a7b223f33c09a0fe8-1793567845085",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 54,
+          "pnl": 847528.3098020967,
+          "vol": 69947.501332
+        }
+      ]
+    },
+    {
+      "address": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+      "name": "chubbytoro",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 55,
+          "pnl": 827186.0355647452,
+          "vol": 12837030.593447004
+        },
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 79,
+          "pnl": 827186.0355647452,
+          "vol": 12837030.593447004
+        }
+      ]
+    },
+    {
+      "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
+      "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 56,
+          "pnl": 814421.8188550001,
+          "vol": 13681692.837356998
+        },
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 66,
+          "pnl": 814421.8188550001,
+          "vol": 13681692.837356998
+        }
+      ]
+    },
+    {
+      "address": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+      "name": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 57,
+          "pnl": 808350.30358988,
+          "vol": 420980.853454002
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 49,
+          "pnl": 393183.905847,
+          "vol": 71733.82449500002
+        }
+      ]
+    },
+    {
+      "address": "0xcc39a528488e411b39dee53befcecc7a94768a77",
+      "name": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 58,
+          "pnl": 801428.2566715801,
+          "vol": 398005.1564510011
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 45,
+          "pnl": 393679.766387,
+          "vol": 67502.3450219999
+        }
+      ]
+    },
+    {
+      "address": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
+      "name": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 59,
+          "pnl": 796923.037407245,
+          "vol": 373235.5020259997
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 50,
+          "pnl": 393087.71124699997,
+          "vol": 58791.28448100001
+        }
+      ]
+    },
+    {
+      "address": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+      "name": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 60,
+          "pnl": 789592.779927485,
+          "vol": 366242.88571400143
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 47,
+          "pnl": 393272.1789643501,
+          "vol": 59753.40010400003
+        }
+      ]
+    },
+    {
+      "address": "0xda4ef96fbd1fccbd0d1f6b658011a3e6ff1d01e2",
+      "name": "0xB01126aFfC7191607479d542C3F953A4C18115Fb-1779887208441",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 61,
+          "pnl": 784866.8868457349,
+          "vol": 347180.2503810002
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 48,
+          "pnl": 393210.53461999993,
+          "vol": 53579.75707399999
+        }
+      ]
+    },
+    {
+      "address": "0x217d1e586fc68b4543753caf4cb84008a47f1851",
+      "name": "0xa07576c5a1f8EDf693d883EE4c5265d4F403857E-1779887213581",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 62,
+          "pnl": 783530.3185720199,
+          "vol": 350372.64353099983
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 56,
+          "pnl": 392423.56978400005,
+          "vol": 53888.806459000014
+        }
+      ]
+    },
+    {
+      "address": "0x3798bde457978af9aaf95a52de99853fafef9fb1",
+      "name": "0x72d15794cef9DD3171442A1CDa3084EB58e85a60-1779887246239",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 63,
+          "pnl": 774688.6658212752,
+          "vol": 330629.5481969999
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 46,
+          "pnl": 393367.46006300004,
+          "vol": 52754.37279100004
+        }
+      ]
+    },
+    {
+      "address": "0x61d77b3ccfae96843d8463501267a6d038955e00",
+      "name": "0x7328630eCf36cD83fFdC48Da3ffEdB89168cc581-1779887395743",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 64,
+          "pnl": 771509.85604898,
+          "vol": 325069.0901350006
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 44,
+          "pnl": 393770.77892685996,
+          "vol": 46892.04426
+        }
+      ]
+    },
+    {
+      "address": "0x797ad2392ba98534582866b38338f17019710ca0",
+      "name": "0xA0657D2B591E35eE216c76ad1AdF8e9386b7F043-1779887388672",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 65,
+          "pnl": 766769.730776075,
+          "vol": 315179.1125540001
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 58,
+          "pnl": 392156.563022,
+          "vol": 47078.68330100003
+        }
+      ]
+    },
+    {
+      "address": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
+      "name": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 66,
+          "pnl": 764569.5845161598,
+          "vol": 305928.763974
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 54,
+          "pnl": 392632.8110379999,
+          "vol": 42922.58099299999
+        }
+      ]
+    },
+    {
+      "address": "0x1f4ce554d7343db49c35e450df2643ca10bfacc4",
+      "name": "0x20e5e881c81fE92370d5841757AafF6332Ec1140-1779887383670",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 67,
+          "pnl": 764082.3155105251,
+          "vol": 317520.19272999995
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 65,
+          "pnl": 391702.71488970006,
+          "vol": 48899.322191
+        }
+      ]
+    },
+    {
+      "address": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
+      "name": "roshanMVP1",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 68,
+          "pnl": 760647.7467037238,
+          "vol": 5193604.062371012
+        }
+      ]
+    },
+    {
+      "address": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
+      "name": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 69,
+          "pnl": 758374.88243589,
+          "vol": 296980.93142200005
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 70,
+          "pnl": 391515.22253802005,
+          "vol": 44813.632161000016
+        }
+      ]
+    },
+    {
+      "address": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
+      "name": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 70,
+          "pnl": 754802.7123110349,
+          "vol": 279332.7947149999
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 85,
+          "pnl": 391078.82790267497,
+          "vol": 37187.49374
+        }
+      ]
+    },
+    {
+      "address": "0xb8c5238d8126123267b80b448d68ce983b389b58",
+      "name": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 71,
+          "pnl": 751859.3391101001,
+          "vol": 285276.9208670005
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 86,
+          "pnl": 390956.53720300004,
+          "vol": 42485.86032200001
+        }
+      ]
+    },
+    {
+      "address": "0x2dda38b63bb9a3d005f77e3aa241737a94f23b34",
+      "name": "0x091E5Bb3B1e8239d734DC59647Ca87f0EbE149e0-1779887425700",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 72,
+          "pnl": 747779.6845193099,
+          "vol": 267819.89158299955
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 60,
+          "pnl": 392026.2205659,
+          "vol": 38806.512460999984
+        }
+      ]
+    },
+    {
+      "address": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
+      "name": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 73,
+          "pnl": 740785.0265813451,
+          "vol": 254586.36414199974
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 55,
+          "pnl": 392485.68387918005,
+          "vol": 36215.843292000005
+        }
+      ]
+    },
+    {
+      "address": "0x587050c6eae840a145e754ee4a0cd15bd071c95b",
+      "name": "0xf7098e5bF060edE0F074B0EF9196761A599Aa7Bf-1779887472295",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 74,
+          "pnl": 739017.2232111499,
+          "vol": 247584.4160099998
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 53,
+          "pnl": 392641.758014,
+          "vol": 35875.60051999999
+        }
+      ]
+    },
+    {
+      "address": "0x30a8e8050c2733b0d0fe0055255a035c4b6ff7fc",
+      "name": "0xC84e712F3C47A7532BE17f758fE6Bd45695cA5D2-1779887461766",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 75,
+          "pnl": 738922.557735795,
+          "vol": 262116.8599000012
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 93,
+          "pnl": 390209.571205105,
+          "vol": 37376.07185899998
+        }
+      ]
+    },
+    {
+      "address": "0x8eeaccd25b7c0368d04bf207cb4b990107a55bc3",
+      "name": "0x6BE68b475d7B0f0382912C59A669B6C3E29339A0-1779887477443",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 76,
+          "pnl": 736398.7936343199,
+          "vol": 239871.19912699953
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 66,
+          "pnl": 391655.4597171,
+          "vol": 36609.339147000006
+        }
+      ]
+    },
+    {
+      "address": "0x556401ae030c6b699b5613827fb72095ad5a924d",
+      "name": "0x3F7e03e23520fA94488aD1acd971894bC79823dD-1779887489748",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 77,
+          "pnl": 732712.2746886648,
+          "vol": 228192.59335199988
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 52,
+          "pnl": 392680.79148064996,
+          "vol": 35121.500758999995
+        }
+      ]
+    },
+    {
+      "address": "0x7246868b2bef336829b633a78bc3c26ca2601e76",
+      "name": "0x619937c3b3bEEcE287d64D4703E7877D1a04B21F-1779887484700",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 78,
+          "pnl": 731482.748025955,
+          "vol": 226703.81892600053
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 57,
+          "pnl": 392256.74097505497,
+          "vol": 33298.230438
+        }
+      ]
+    },
+    {
+      "address": "0x0eaf251518f95c59e852921eb71ea4c8b34cdedd",
+      "name": "0x5E3d5AEbFEd18c0DDd51cBE65486e0CFfae91D4B-1779887497011",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 79,
+          "pnl": 723510.59877662,
+          "vol": 210350.661152001
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 74,
+          "pnl": 391445.36473100004,
+          "vol": 33385.840923
+        }
+      ]
+    },
+    {
+      "address": "0xdf402a8b969d94a4cbb488094095b88f5f03c48b",
+      "name": "0x21d02104355B57AD1CAB8e779325cbfdDF16144a-1779887509314",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 80,
+          "pnl": 721523.8703443699,
+          "vol": 205934.68504600012
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 67,
+          "pnl": 391639.142964,
+          "vol": 30934.685287000008
+        }
+      ]
+    },
+    {
+      "address": "0xe6771c80481938a411b4abffa213aa7b078630e3",
+      "name": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
       "xUsername": "",
       "verified": false,
       "profileImage": "",
@@ -1881,8 +1888,38 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 81,
-          "pnl": 657227.5905547742,
-          "vol": 1506484.355067995
+          "pnl": 720777.0307711001,
+          "vol": 203978.2094120003
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 80,
+          "pnl": 391156.579984,
+          "vol": 30254.050179000005
+        }
+      ]
+    },
+    {
+      "address": "0xe60400d88fe2faec170c5a2ce3ad2774cebd50d5",
+      "name": "0x110218dbA29f8A26B83e427BBC0453b7e9939652-1779887514454",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 82,
+          "pnl": 718397.79242391,
+          "vol": 199716.46778300015
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 79,
+          "pnl": 391243.58454401,
+          "vol": 32348.46986
         }
       ]
     },
@@ -1896,16 +1933,16 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 82,
-          "pnl": 655967.8749823751,
-          "vol": 190712.86637800027
+          "rank": 83,
+          "pnl": 715789.32060197,
+          "vol": 186995.20374700037
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 69,
-          "pnl": 394225.08746699995,
-          "vol": 28541.938358999963
+          "rank": 64,
+          "pnl": 391751.92871675,
+          "vol": 29224.828018999982
         }
       ]
     },
@@ -1919,39 +1956,16 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 83,
-          "pnl": 655411.45383137,
-          "vol": 189961.84550599993
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 52,
-          "pnl": 395617.05212699994,
-          "vol": 28563.908484000007
-        }
-      ]
-    },
-    {
-      "address": "0x9d5f1b8ea79119cd548d679a46cee99049c86421",
-      "name": "0x97Fcc4569D9a129893C0daC6693c8FC812c5200A-1779887529910",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
           "rank": 84,
-          "pnl": 647437.503343445,
-          "vol": 172846.63844600008
+          "pnl": 715111.4903353449,
+          "vol": 185030.30128299978
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 59,
-          "pnl": 394740.341397,
-          "vol": 27129.088974000024
+          "rank": 51,
+          "pnl": 393000.59324599995,
+          "vol": 28742.616756000014
         }
       ]
     },
@@ -1966,15 +1980,38 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 85,
-          "pnl": 647351.8848467299,
-          "vol": 172143.24735000002
+          "pnl": 707642.5795832898,
+          "vol": 166915.08439999996
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
           "rank": 71,
-          "pnl": 394049.66277599987,
-          "vol": 24962.329333999984
+          "pnl": 391507.36807599996,
+          "vol": 24802.082461000013
+        }
+      ]
+    },
+    {
+      "address": "0x9d5f1b8ea79119cd548d679a46cee99049c86421",
+      "name": "0x97Fcc4569D9a129893C0daC6693c8FC812c5200A-1779887529910",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 86,
+          "pnl": 707319.5644786999,
+          "vol": 167977.90711500007
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 59,
+          "pnl": 392051.71661410504,
+          "vol": 26541.631927000017
         }
       ]
     },
@@ -1988,32 +2025,16 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 86,
-          "pnl": 644452.007519655,
-          "vol": 162196.88569900006
+          "rank": 87,
+          "pnl": 704283.0818481852,
+          "vol": 158874.09355500012
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 81,
-          "pnl": 393782.29759800003,
-          "vol": 22213.507886000014
-        }
-      ]
-    },
-    {
-      "address": "0xe5b70fd855af9258d9463992e4f1ed7987905ee3",
-      "name": "Mikal25",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3799716-9cfdae22-ef9f-4015-b6b5-b291633e129b.png",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 87,
-          "pnl": 628959.4883969744,
-          "vol": 10315325.633492
+          "rank": 88,
+          "pnl": 390930.937504,
+          "vol": 23062.396666000015
         }
       ]
     },
@@ -2028,15 +2049,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 88,
-          "pnl": 622373.3604334701,
-          "vol": 108612.95063499987
+          "pnl": 684515.6606830402,
+          "vol": 109578.23442799987
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 67,
-          "pnl": 394282.07817900006,
-          "vol": 21466.962269000007
+          "rank": 62,
+          "pnl": 391838.01253070007,
+          "vol": 20847.094338000003
         }
       ]
     },
@@ -2051,15 +2072,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 89,
-          "pnl": 620357.3045439599,
-          "vol": 105426.79642399999
+          "pnl": 682513.7147329049,
+          "vol": 106255.8605259998
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 57,
-          "pnl": 395001.273562,
-          "vol": 21484.24434700001
+          "rank": 72,
+          "pnl": 391490.8726267799,
+          "vol": 20965.820921000006
         }
       ]
     },
@@ -2074,15 +2095,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 90,
-          "pnl": 615899.1433465449,
-          "vol": 94767.18513899986
+          "pnl": 677892.734447275,
+          "vol": 95240.40133400002
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 61,
-          "pnl": 394420.381546,
-          "vol": 18201.329383000004
+          "rank": 69,
+          "pnl": 391539.279709,
+          "vol": 18030.200581
         }
       ]
     },
@@ -2097,15 +2118,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 91,
-          "pnl": 615484.6240948599,
-          "vol": 93441.56085500002
+          "pnl": 677520.6345786148,
+          "vol": 94456.27138100012
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 58,
-          "pnl": 394836.4231799999,
-          "vol": 15715.630006999998
+          "rank": 61,
+          "pnl": 391898.412802,
+          "vol": 15021.339624999995
         }
       ]
     },
@@ -2120,15 +2141,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 92,
-          "pnl": 611779.63777153,
-          "vol": 83770.78002699997
+          "pnl": 673850.833991755,
+          "vol": 83978.52926999996
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 64,
-          "pnl": 394388.165409,
-          "vol": 15496.591747
+          "rank": 68,
+          "pnl": 391545.351483,
+          "vol": 15128.116593000002
         }
       ]
     },
@@ -2143,15 +2164,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 93,
-          "pnl": 609547.8872727399,
-          "vol": 72225.73875399993
+          "pnl": 671827.61391098,
+          "vol": 72552.40997699997
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 66,
-          "pnl": 394289.166784,
-          "vol": 13884.239296000005
+          "rank": 75,
+          "pnl": 391440.23510299996,
+          "vol": 13834.848884999996
         }
       ]
     },
@@ -2166,15 +2187,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 94,
-          "pnl": 609110.84405006,
-          "vol": 75902.1484879998
+          "pnl": 671278.4752441001,
+          "vol": 76897.5923729999
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 79,
-          "pnl": 393818.18677350006,
-          "vol": 13103.292144000003
+          "rank": 73,
+          "pnl": 391450.0694100001,
+          "vol": 14307.949178
         }
       ]
     },
@@ -2189,15 +2210,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 95,
-          "pnl": 608322.7893603649,
-          "vol": 78197.83726200002
+          "pnl": 670556.1073305199,
+          "vol": 79029.594453
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 83,
-          "pnl": 393700.538193,
-          "vol": 13626.592266
+          "rank": 78,
+          "pnl": 391309.7513090001,
+          "vol": 14101.970509000002
         }
       ]
     },
@@ -2212,21 +2233,21 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 96,
-          "pnl": 607593.091245055,
-          "vol": 71694.122219
+          "pnl": 669641.591318465,
+          "vol": 71638.31890200004
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 88,
-          "pnl": 393425.225167,
-          "vol": 12393.426538000002
+          "rank": 90,
+          "pnl": 390799.82871800003,
+          "vol": 12567.504157
         }
       ]
     },
     {
-      "address": "0x76eca4109d0dfe8649d5e3861dfccac67ae7d630",
-      "name": "hqb.prediction",
+      "address": "0xa12d726d08f50fca28c207f704f8737159ffa36f",
+      "name": "0x2355df3Aec7f22576442096e6290BF4f6Db36949-1779887591059",
       "xUsername": "",
       "verified": false,
       "profileImage": "",
@@ -2235,8 +2256,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 97,
-          "pnl": 606901.8409437961,
-          "vol": 1399281.2376050001
+          "pnl": 667699.5990820399,
+          "vol": 64213.98871900002
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 63,
+          "pnl": 391810.305536,
+          "vol": 10142.339939
         }
       ]
     },
@@ -2251,38 +2279,15 @@
           "timePeriod": "MONTH",
           "orderBy": "PNL",
           "rank": 98,
-          "pnl": 605549.3738041801,
-          "vol": 63418.917402000065
+          "pnl": 667383.3078195001,
+          "vol": 63453.734609000036
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 75,
-          "pnl": 393907.861489,
-          "vol": 10417.02172999999
-        }
-      ]
-    },
-    {
-      "address": "0xa12d726d08f50fca28c207f704f8737159ffa36f",
-      "name": "0x2355df3Aec7f22576442096e6290BF4f6Db36949-1779887591059",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "PNL",
-          "rank": 99,
-          "pnl": 605402.4651837251,
-          "vol": 63916.22070199998
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 62,
-          "pnl": 394411.75350600004,
-          "vol": 10064.187933999998
+          "rank": 89,
+          "pnl": 390889.30355500005,
+          "vol": 10699.785422999996
         }
       ]
     },
@@ -2296,16 +2301,39 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "PNL",
-          "rank": 100,
-          "pnl": 602460.9273174099,
-          "vol": 59187.168905
+          "rank": 99,
+          "pnl": 664975.411102355,
+          "vol": 58756.22155500002
         },
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 77,
-          "pnl": 393852.049839,
-          "vol": 8410.839202000001
+          "rank": 76,
+          "pnl": 391429.02553600003,
+          "vol": 8430.668974999999
+        }
+      ]
+    },
+    {
+      "address": "0x1a2d7da8bff8ddb529db03ffa5855a86d5f829c5",
+      "name": "0x560296e891A691ADdBfDBa2795f97b48c0391b1d-1779887606309",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "PNL",
+          "rank": 100,
+          "pnl": 663885.67487435,
+          "vol": 56982.3700490001
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 92,
+          "pnl": 390390.197306,
+          "vol": 9421.716393
         }
       ]
     },
@@ -2320,15 +2348,15 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 4,
-          "pnl": -80597.79874084484,
-          "vol": 102679956.30592585
+          "pnl": -159154.65574210935,
+          "vol": 103159963.99583764
         },
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
           "rank": 4,
-          "pnl": 13326343.072359,
-          "vol": 1607590273.596603
+          "pnl": 13325348.165601,
+          "vol": 1609952625.2572997
         }
       ]
     },
@@ -2343,15 +2371,15 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 5,
-          "pnl": -3380987.7252240553,
-          "vol": 91472866.94035116
+          "pnl": -3253759.7862321883,
+          "vol": 90554394.79342504
         },
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
           "rank": 23,
-          "pnl": 5044668.017352,
-          "vol": 500353780.6377204
+          "pnl": 5140751.440059,
+          "vol": 500623086.0902394
         }
       ]
     },
@@ -2366,24 +2394,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 6,
-          "pnl": -2049466.8491346664,
-          "vol": 76648058.21793592
-        }
-      ]
-    },
-    {
-      "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-      "name": "robloxgamblemaster-2008-10-18",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 7,
-          "pnl": 84310.54798459233,
-          "vol": 70825285.44281407
+          "pnl": -1410744.3204885502,
+          "vol": 72747170.7106759
         }
       ]
     },
@@ -2398,31 +2410,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 8,
-          "pnl": -385399.03919148206,
-          "vol": 67031865.28144868
-        }
-      ]
-    },
-    {
-      "address": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-      "name": "HomeRunHazard",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 9,
-          "pnl": 372150.6099501912,
-          "vol": 62993959.46301183
-        },
-        {
-          "timePeriod": "ALL",
-          "orderBy": "PNL",
-          "rank": 48,
-          "pnl": 3332781.257043,
-          "vol": 578527935.4166142
+          "pnl": -374420.8090652733,
+          "vol": 66920745.59968063
         }
       ]
     },
@@ -2436,9 +2425,32 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
+          "rank": 9,
+          "pnl": -71042.5091356964,
+          "vol": 65580838.569291405
+        }
+      ]
+    },
+    {
+      "address": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+      "name": "HomeRunHazard",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
           "rank": 10,
-          "pnl": -102182.74557791546,
-          "vol": 61016303.79067649
+          "pnl": 270432.5336763287,
+          "vol": 62159560.567310855
+        },
+        {
+          "timePeriod": "ALL",
+          "orderBy": "PNL",
+          "rank": 49,
+          "pnl": 3305607.521179,
+          "vol": 580426611.4559766
         }
       ]
     },
@@ -2453,8 +2465,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 11,
-          "pnl": -220088.99662895524,
-          "vol": 57578758.792292014
+          "pnl": -254654.43114578814,
+          "vol": 57240300.30598608
         }
       ]
     },
@@ -2469,15 +2481,15 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 12,
-          "pnl": 8253.354704060475,
-          "vol": 56577963.13237203
+          "pnl": -47186.79454522079,
+          "vol": 56472485.08492499
         },
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 91,
-          "pnl": 1892703.746008,
-          "vol": 282149496.1117196
+          "rank": 89,
+          "pnl": 1906123.103072,
+          "vol": 283668250.0267813
         }
       ]
     },
@@ -2491,9 +2503,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 14,
-          "pnl": -915813.7833326926,
-          "vol": 55050613.483273
+          "rank": 13,
+          "pnl": -380705.5834103798,
+          "vol": 55935709.95516201
         }
       ]
     },
@@ -2508,8 +2520,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 15,
-          "pnl": -13849.614777332798,
-          "vol": 50774040.89670581
+          "pnl": -18628.533906957062,
+          "vol": 51739519.37626163
         }
       ]
     },
@@ -2524,8 +2536,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 16,
-          "pnl": -2210486.5833773236,
-          "vol": 47645842.25635801
+          "pnl": -1957356.0970878603,
+          "vol": 47394403.20809901
         }
       ]
     },
@@ -2540,8 +2552,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 17,
-          "pnl": 468262.3953345823,
-          "vol": 46250638.609139994
+          "pnl": 366860.00321696815,
+          "vol": 46311135.947583996
         }
       ]
     },
@@ -2555,9 +2567,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 19,
-          "pnl": -186550.43275135668,
-          "vol": 44667454.231208816
+          "rank": 18,
+          "pnl": -851135.4693007467,
+          "vol": 45821673.52233284
         }
       ]
     },
@@ -2572,8 +2584,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 20,
-          "pnl": -1682887.7846550008,
-          "vol": 40642372.80606998
+          "pnl": -1548035.1401890004,
+          "vol": 40494867.52172298
         }
       ]
     },
@@ -2588,8 +2600,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 22,
-          "pnl": -260648.18068290383,
-          "vol": 33814510.621761784
+          "pnl": -221052.04806185828,
+          "vol": 32928060.60871007
         }
       ]
     },
@@ -2604,88 +2616,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 23,
-          "pnl": 38076.58187031644,
-          "vol": 31487408.60467902
-        }
-      ]
-    },
-    {
-      "address": "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
-      "name": "0x228B8d11EBa89BF1c554f8879a9293B7106DaF4c-1765442354872",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 25,
-          "pnl": -895951.5694444891,
-          "vol": 30903612.595728844
-        }
-      ]
-    },
-    {
-      "address": "0x893575c7d99542163c6b6e8a0fe5af0b6d217daa",
-      "name": "antec",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 26,
-          "pnl": -481210.9726538751,
-          "vol": 29690772.29346594
-        }
-      ]
-    },
-    {
-      "address": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
-      "name": "0x06dc51826bc524d9a83770e7de9dd7e005b0452",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 27,
-          "pnl": -134589.44696242292,
-          "vol": 29460105.13323587
-        }
-      ]
-    },
-    {
-      "address": "0xeebde7a0e019a63e6b476eb425505b7b3e6eba30",
-      "name": "Bonereaper",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 28,
-          "pnl": 159397.55670527526,
-          "vol": 28523375.052702997
-        }
-      ]
-    },
-    {
-      "address": "0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6",
-      "name": "suntori",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 29,
-          "pnl": -17135.19238728535,
-          "vol": 28329463.260999918
+          "pnl": 39392.84135565061,
+          "vol": 32480829.192459036
         }
       ]
     },
@@ -2699,64 +2631,89 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
+          "rank": 24,
+          "pnl": -2027080.40016953,
+          "vol": 31625733.667968005
+        }
+      ]
+    },
+    {
+      "address": "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
+      "name": "0x228B8d11EBa89BF1c554f8879a9293B7106DaF4c-1765442354872",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 26,
+          "pnl": -511127.7059727355,
+          "vol": 29907763.200927906
+        }
+      ]
+    },
+    {
+      "address": "0x893575c7d99542163c6b6e8a0fe5af0b6d217daa",
+      "name": "antec",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 27,
+          "pnl": -510047.471901758,
+          "vol": 29365467.50280995
+        }
+      ]
+    },
+    {
+      "address": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+      "name": "0x06dc51826bc524d9a83770e7de9dd7e005b0452",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 28,
+          "pnl": -152082.06016970752,
+          "vol": 28618672.410689943
+        }
+      ]
+    },
+    {
+      "address": "0xeebde7a0e019a63e6b476eb425505b7b3e6eba30",
+      "name": "Bonereaper",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 29,
+          "pnl": 155521.65529750026,
+          "vol": 28600604.071767986
+        }
+      ]
+    },
+    {
+      "address": "0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6",
+      "name": "suntori",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
           "rank": 30,
-          "pnl": -1835097.802590292,
-          "vol": 27290572.311638013
-        },
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 40,
-          "pnl": 444059.3390027086,
-          "vol": 12614682.737406
-        }
-      ]
-    },
-    {
-      "address": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
-      "name": "LightParadox",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 31,
-          "pnl": 459314.66537228855,
-          "vol": 26838855.766797744
-        }
-      ]
-    },
-    {
-      "address": "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
-      "name": "Venusian",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 32,
-          "pnl": 315158.7285034377,
-          "vol": 26335951.641302608
-        }
-      ]
-    },
-    {
-      "address": "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a",
-      "name": "Limousin",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 33,
-          "pnl": 285305.4346412639,
-          "vol": 26246109.607018754
+          "pnl": -23131.61130967077,
+          "vol": 28390395.39471842
         }
       ]
     },
@@ -2770,9 +2727,25 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 34,
-          "pnl": 389422.13826400036,
-          "vol": 26033364.518215
+          "rank": 31,
+          "pnl": 371620.92667000025,
+          "vol": 26755992.481119994
+        }
+      ]
+    },
+    {
+      "address": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
+      "name": "LightParadox",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 32,
+          "pnl": 455704.9635268046,
+          "vol": 26755221.80546982
         }
       ]
     },
@@ -2786,9 +2759,41 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
+          "rank": 33,
+          "pnl": -4803187.767779138,
+          "vol": 26431599.212449726
+        }
+      ]
+    },
+    {
+      "address": "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a",
+      "name": "Limousin",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 34,
+          "pnl": 379397.5795629149,
+          "vol": 26394151.162980724
+        }
+      ]
+    },
+    {
+      "address": "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
+      "name": "Venusian",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
           "rank": 35,
-          "pnl": -4819468.201344563,
-          "vol": 25941603.17130669
+          "pnl": 328635.3538428233,
+          "vol": 26362370.86736757
         }
       ]
     },
@@ -2803,8 +2808,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 36,
-          "pnl": -59892.368796702576,
-          "vol": 25661417.936938997
+          "pnl": -85063.90306006308,
+          "vol": 25856324.360252038
         }
       ]
     },
@@ -2819,31 +2824,24 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 37,
-          "pnl": 355988.41070555896,
-          "vol": 25293591.127322696
+          "pnl": 383882.4526089779,
+          "vol": 25416694.35266969
         }
       ]
     },
     {
-      "address": "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029",
-      "name": "primm",
+      "address": "0xfc25f141ed27bb1787338d2c4e7f51e3a15e1f7f",
+      "name": "Malfunction.",
       "xUsername": "",
       "verified": false,
-      "profileImage": "",
+      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1500258-c2ba7f97-e929-4525-b9ed-60ed0473df48.png",
       "boards": [
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 40,
-          "pnl": 329419.52958824125,
-          "vol": 23080097.703479037
-        },
-        {
-          "timePeriod": "ALL",
-          "orderBy": "PNL",
-          "rank": 39,
-          "pnl": 3815158.92123,
-          "vol": 76671367.54458568
+          "pnl": 28381.41375362873,
+          "vol": 23271237.897847995
         }
       ]
     },
@@ -2858,8 +2856,31 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 41,
-          "pnl": -676348.500432156,
-          "vol": 23048236.65464
+          "pnl": -783654.5933887532,
+          "vol": 22905949.409733016
+        }
+      ]
+    },
+    {
+      "address": "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029",
+      "name": "primm",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 42,
+          "pnl": 338318.61673875526,
+          "vol": 22750853.025451012
+        },
+        {
+          "timePeriod": "ALL",
+          "orderBy": "PNL",
+          "rank": 40,
+          "pnl": 3815158.92123,
+          "vol": 76805987.89366168
         }
       ]
     },
@@ -2873,25 +2894,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 42,
-          "pnl": -1267.8842049977975,
-          "vol": 22751764.031722996
-        }
-      ]
-    },
-    {
-      "address": "0xfc25f141ed27bb1787338d2c4e7f51e3a15e1f7f",
-      "name": "Malfunction.",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1500258-c2ba7f97-e929-4525-b9ed-60ed0473df48.png",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 44,
-          "pnl": 27007.622734385775,
-          "vol": 21848019.243114006
+          "rank": 43,
+          "pnl": -20851.217184997924,
+          "vol": 22441712.532807015
         }
       ]
     },
@@ -2906,8 +2911,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 45,
-          "pnl": 25078.705133209805,
-          "vol": 21701913.352479797
+          "pnl": 31137.034245606752,
+          "vol": 21367164.730538785
         }
       ]
     },
@@ -2922,8 +2927,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 46,
-          "pnl": 51210.93436999977,
-          "vol": 20346261.234314997
+          "pnl": 52238.90144999976,
+          "vol": 21054800.159871
         }
       ]
     },
@@ -2937,25 +2942,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 49,
-          "pnl": 81427.0698484808,
-          "vol": 19145496.82097201
-        }
-      ]
-    },
-    {
-      "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
-      "name": "0x1a5c09d9a082aAF2A543b1Fc7bCE36c41dD8a375-1774116788380",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 50,
-          "pnl": 331226.43275599944,
-          "vol": 18693738.178546004
+          "rank": 48,
+          "pnl": 89446.88516345082,
+          "vol": 19189976.74246199
         }
       ]
     },
@@ -2970,8 +2959,24 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 51,
-          "pnl": -39024.12394299991,
-          "vol": 18494947.340015005
+          "pnl": -15303.434949999872,
+          "vol": 18666896.733738
+        }
+      ]
+    },
+    {
+      "address": "0x09bed1976600971fd9f9db454a9c302c7a559c32",
+      "name": "Momo63",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 52,
+          "pnl": 76949.34413021884,
+          "vol": 18497446.343169007
         }
       ]
     },
@@ -2985,9 +2990,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 52,
-          "pnl": 9017.559552790059,
-          "vol": 17916944.581648942
+          "rank": 53,
+          "pnl": 7189.854388594555,
+          "vol": 18036540.036507975
         }
       ]
     },
@@ -3001,32 +3006,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 53,
-          "pnl": -282522.49879105826,
-          "vol": 17879038.352874096
-        }
-      ]
-    },
-    {
-      "address": "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
-      "name": "CandleHammerDrums",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
           "rank": 54,
-          "pnl": -261010.52965184732,
-          "vol": 17133479.208970986
-        },
-        {
-          "timePeriod": "ALL",
-          "orderBy": "PNL",
-          "rank": 75,
-          "pnl": 2199017.796308,
-          "vol": 101643530.43117906
+          "pnl": -248840.22041409035,
+          "vol": 17819760.75729806
         }
       ]
     },
@@ -3041,8 +3023,31 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 55,
-          "pnl": 23988.007591000256,
-          "vol": 16746072.115778005
+          "pnl": -65979.33131299996,
+          "vol": 17220166.6374
+        }
+      ]
+    },
+    {
+      "address": "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+      "name": "CandleHammerDrums",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 56,
+          "pnl": -249653.4715768153,
+          "vol": 16692294.371666973
+        },
+        {
+          "timePeriod": "ALL",
+          "orderBy": "PNL",
+          "rank": 73,
+          "pnl": 2223749.93554,
+          "vol": 102047427.1922192
         }
       ]
     },
@@ -3056,57 +3061,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 56,
-          "pnl": -182457.35555028205,
-          "vol": 16375672.470769096
-        }
-      ]
-    },
-    {
-      "address": "0x07db5765beba17be154cbfbd6324a15f3c81fa4f",
-      "name": "PLACEYOURBETS123",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
           "rank": 57,
-          "pnl": -618692.7428410469,
-          "vol": 15612460.325322002
-        }
-      ]
-    },
-    {
-      "address": "0x09bed1976600971fd9f9db454a9c302c7a559c32",
-      "name": "Momo63",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 58,
-          "pnl": 73453.42558113977,
-          "vol": 15599963.700326998
-        }
-      ]
-    },
-    {
-      "address": "0xa3c2ec158f222f3f4f5f4f57b113d761a4d3df3d",
-      "name": "0xA3c2EC158F222F3F4f5F4f57b113d761a4D3df3d-1774679893278",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 59,
-          "pnl": -245287.440188744,
-          "vol": 15517827.438388012
+          "pnl": -175480.5388148907,
+          "vol": 16408810.331953065
         }
       ]
     },
@@ -3120,15 +3077,15 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 60,
-          "pnl": 387258.295986,
-          "vol": 15435096.637087986
+          "rank": 58,
+          "pnl": 387383.92786699993,
+          "vol": 15826319.755464993
         }
       ]
     },
     {
-      "address": "0x758dac51ba3cc9a246a79787da9df11c5f425d9e",
-      "name": "a5533",
+      "address": "0x07db5765beba17be154cbfbd6324a15f3c81fa4f",
+      "name": "PLACEYOURBETS123",
       "xUsername": "",
       "verified": false,
       "profileImage": "",
@@ -3136,9 +3093,25 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 61,
-          "pnl": -351243.34221815795,
-          "vol": 15184977.110624064
+          "rank": 59,
+          "pnl": -554071.870752723,
+          "vol": 15665500.424436016
+        }
+      ]
+    },
+    {
+      "address": "0xa3c2ec158f222f3f4f5f4f57b113d761a4d3df3d",
+      "name": "0xA3c2EC158F222F3F4f5F4f57b113d761a4D3df3d-1774679893278",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 60,
+          "pnl": -283719.67082877754,
+          "vol": 15661753.032493018
         }
       ]
     },
@@ -3152,9 +3125,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 62,
-          "pnl": 30651.868132928597,
-          "vol": 15108164.948476007
+          "rank": 61,
+          "pnl": 29781.304945406024,
+          "vol": 15079339.129365053
         }
       ]
     },
@@ -3168,9 +3141,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 63,
-          "pnl": 63528.97304447929,
-          "vol": 14753926.063934982
+          "rank": 62,
+          "pnl": 62981.847741528814,
+          "vol": 14855326.200534992
         }
       ]
     },
@@ -3184,31 +3157,15 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 64,
-          "pnl": -445069.9744373411,
-          "vol": 14585322.572309017
+          "rank": 63,
+          "pnl": -440631.74137226184,
+          "vol": 14665917.167459995
         }
       ]
     },
     {
-      "address": "0x9b89ef1f344d3e17b37ccdff3bccf62d04f04244",
-      "name": "Woaifacai",
-      "xUsername": "Woaifacai888",
-      "verified": false,
-      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-8733429-5c0f8655-20cb-4548-befb-e172efcda82c.webp",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 65,
-          "pnl": -1001544.3001680006,
-          "vol": 14147952.897130001
-        }
-      ]
-    },
-    {
-      "address": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
-      "name": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
+      "address": "0x758dac51ba3cc9a246a79787da9df11c5f425d9e",
+      "name": "a5533",
       "xUsername": "",
       "verified": false,
       "profileImage": "",
@@ -3216,9 +3173,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 66,
-          "pnl": 48257.037254275405,
-          "vol": 14139684.840040004
+          "rank": 64,
+          "pnl": -323329.9839618224,
+          "vol": 14196164.028025161
         }
       ]
     },
@@ -3232,25 +3189,25 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 68,
-          "pnl": -45602.21217339693,
-          "vol": 13683453.103836
+          "rank": 65,
+          "pnl": -40634.29526227852,
+          "vol": 13716179.583754
         }
       ]
     },
     {
-      "address": "0xc69bd5567b40ef4d11922eaa57e1f9be1c642076",
-      "name": "vtcchampion52",
-      "xUsername": "vtcchamp52",
+      "address": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
+      "name": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
+      "xUsername": "",
       "verified": false,
-      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-8942959-44f27cd3-68a9-4428-98b4-4ce8fb4e6ad1.gif",
+      "profileImage": "",
       "boards": [
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 69,
-          "pnl": -469230.6510735733,
-          "vol": 13542811.533967
+          "rank": 67,
+          "pnl": 99938.39853958134,
+          "vol": 13346480.13173799
         }
       ]
     },
@@ -3264,25 +3221,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 70,
-          "pnl": 232458.07790486753,
-          "vol": 13420567.436215
-        }
-      ]
-    },
-    {
-      "address": "0x21ffd2b7a212a6f277ed3eca1a9f8efcbca90d71",
-      "name": "Haradwaith",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1267746-f048109a-fad4-4227-b402-113358f50961.png",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 71,
-          "pnl": 25726.938207759988,
-          "vol": 13247990.91990236
+          "rank": 68,
+          "pnl": 247427.3616742269,
+          "vol": 13345919.327639999
         }
       ]
     },
@@ -3296,9 +3237,57 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
+          "rank": 69,
+          "pnl": -126662.43668055697,
+          "vol": 13155714.360294012
+        }
+      ]
+    },
+    {
+      "address": "0x21ffd2b7a212a6f277ed3eca1a9f8efcbca90d71",
+      "name": "Haradwaith",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1267746-f048109a-fad4-4227-b402-113358f50961.png",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 70,
+          "pnl": -7455.769333543765,
+          "vol": 13138713.922020447
+        }
+      ]
+    },
+    {
+      "address": "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e",
+      "name": "0x4f2",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 71,
+          "pnl": 9028.509031221387,
+          "vol": 13094321.292467002
+        }
+      ]
+    },
+    {
+      "address": "0x9b89ef1f344d3e17b37ccdff3bccf62d04f04244",
+      "name": "Woaifacai",
+      "xUsername": "Woaifacai888",
+      "verified": false,
+      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-8733429-5c0f8655-20cb-4548-befb-e172efcda82c.webp",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
           "rank": 72,
-          "pnl": -104374.70029061823,
-          "vol": 12962860.486864015
+          "pnl": -962846.2515770234,
+          "vol": 13080561.089225003
         }
       ]
     },
@@ -3313,8 +3302,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 73,
-          "pnl": -15923.341246158958,
-          "vol": 12939878.293506918
+          "pnl": 1872.378924586541,
+          "vol": 13044315.390952973
         }
       ]
     },
@@ -3329,24 +3318,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 74,
-          "pnl": 40849.81017743494,
-          "vol": 12828796.340173982
-        }
-      ]
-    },
-    {
-      "address": "0x684baa57c338c2549aec0aa3f034f695d72a8409",
-      "name": "monkeymashingkeyboard",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 76,
-          "pnl": 57349.26589234,
-          "vol": 12735347.74678
+          "pnl": 47559.98756299985,
+          "vol": 13004491.064652978
         }
       ]
     },
@@ -3360,25 +3333,25 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 77,
-          "pnl": 26266.477109138505,
-          "vol": 12641487.21868198
+          "rank": 75,
+          "pnl": 24960.366517568007,
+          "vol": 12982898.188129999
         }
       ]
     },
     {
-      "address": "0x6916cc00aa1c3e75ecf4081df7cae7d2f3592fd4",
-      "name": "x6916Cc00AA1c3e75ECf4081DF7caE7D2f3592fd4",
-      "xUsername": "",
+      "address": "0xc69bd5567b40ef4d11922eaa57e1f9be1c642076",
+      "name": "vtcchampion52",
+      "xUsername": "vtcchamp52",
       "verified": false,
-      "profileImage": "",
+      "profileImage": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-8942959-44f27cd3-68a9-4428-98b4-4ce8fb4e6ad1.gif",
       "boards": [
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 78,
-          "pnl": 25528.24011596795,
-          "vol": 12609959.568661995
+          "rank": 76,
+          "pnl": -538286.2885461878,
+          "vol": 12960909.812355004
         }
       ]
     },
@@ -3392,15 +3365,31 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 79,
-          "pnl": 139738.105365079,
-          "vol": 12363603.285277998
+          "rank": 77,
+          "pnl": 139628.10194852197,
+          "vol": 12883211.165949997
         }
       ]
     },
     {
-      "address": "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e",
-      "name": "0x4f2",
+      "address": "0x684baa57c338c2549aec0aa3f034f695d72a8409",
+      "name": "monkeymashingkeyboard",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 78,
+          "pnl": 181349.4505598555,
+          "vol": 12851184.668116996
+        }
+      ]
+    },
+    {
+      "address": "0x6916cc00aa1c3e75ecf4081df7cae7d2f3592fd4",
+      "name": "x6916Cc00AA1c3e75ECf4081DF7caE7D2f3592fd4",
       "xUsername": "",
       "verified": false,
       "profileImage": "",
@@ -3409,24 +3398,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 80,
-          "pnl": -502.11179157928564,
-          "vol": 12123038.551874006
-        }
-      ]
-    },
-    {
-      "address": "0x796fc6fda8f8e03c03e2a2d012155989960300f6",
-      "name": "6512395314597884",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 81,
-          "pnl": 154706.44054678577,
-          "vol": 12062640.734961998
+          "pnl": 25617.506658183003,
+          "vol": 12632990.54363099
         }
       ]
     },
@@ -3440,9 +3413,25 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
+          "rank": 81,
+          "pnl": 91128.1810176049,
+          "vol": 11864283.483019002
+        }
+      ]
+    },
+    {
+      "address": "0xbc43c8bfbc4d77c2fc9011adad38ba43b88996d3",
+      "name": "0xBc43c8bfBC4d77c2FC9011adaD38Ba43b88996d3-1765231687816",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
           "rank": 82,
-          "pnl": 91389.88199799991,
-          "vol": 11985271.631938998
+          "pnl": -677060.1058242754,
+          "vol": 11779129.74830199
         }
       ]
     },
@@ -3457,24 +3446,8 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 83,
-          "pnl": -557417.9518350874,
-          "vol": 11824311.823055953
-        }
-      ]
-    },
-    {
-      "address": "0xbc43c8bfbc4d77c2fc9011adad38ba43b88996d3",
-      "name": "0xBc43c8bfBC4d77c2FC9011adaD38Ba43b88996d3-1765231687816",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 84,
-          "pnl": -693128.1929236237,
-          "vol": 11575820.413100997
+          "pnl": -521507.99338129326,
+          "vol": 11589807.768426968
         }
       ]
     },
@@ -3488,57 +3461,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 85,
-          "pnl": -126107.65495047468,
-          "vol": 11558435.476156995
-        }
-      ]
-    },
-    {
-      "address": "0x21f4c1a1be34a39a7bc20985df4b7e5a39fb691d",
-      "name": "CrouchPredictions",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 86,
-          "pnl": 37789.954858664896,
-          "vol": 11409336.150323011
-        }
-      ]
-    },
-    {
-      "address": "0x3dfb153c197d4c19d3b31c1ecd2c7b6860eeabaf",
-      "name": "0x3DFb153c197D4C19D3B31c1ecD2c7B6860eeabAf-1722957908185",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 87,
-          "pnl": -393706.8929101675,
-          "vol": 11036613.298819993
-        }
-      ]
-    },
-    {
-      "address": "0xc9bfc7986767173b4f1c3fc9b2c6b255fc7381c0",
-      "name": "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 88,
-          "pnl": 63826.391135711136,
-          "vol": 10978912.355469981
+          "rank": 84,
+          "pnl": -131064.93191699957,
+          "vol": 11250933.218037996
         }
       ]
     },
@@ -3552,9 +3477,25 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 89,
-          "pnl": -663723.7161420434,
-          "vol": 10951542.828438083
+          "rank": 85,
+          "pnl": -641855.4797574449,
+          "vol": 11037111.497667987
+        }
+      ]
+    },
+    {
+      "address": "0xc9bfc7986767173b4f1c3fc9b2c6b255fc7381c0",
+      "name": "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 86,
+          "pnl": 188506.5117058619,
+          "vol": 11018643.140640002
         }
       ]
     },
@@ -3568,25 +3509,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 90,
-          "pnl": 10592.363888000335,
-          "vol": 10807422.644184
-        }
-      ]
-    },
-    {
-      "address": "0xb9587c373c773d023f47c2f85a30b3d5bddcf513",
-      "name": "blue.birds",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "MONTH",
-          "orderBy": "VOL",
-          "rank": 91,
-          "pnl": 59822.36484285502,
-          "vol": 10742220.326251987
+          "rank": 87,
+          "pnl": 10742.373173000311,
+          "vol": 10928389.514183998
         }
       ]
     },
@@ -3600,9 +3525,25 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 92,
-          "pnl": -76295.66403060655,
-          "vol": 10680559.980663976
+          "rank": 88,
+          "pnl": -62586.84794350703,
+          "vol": 10904125.29330599
+        }
+      ]
+    },
+    {
+      "address": "0x21f4c1a1be34a39a7bc20985df4b7e5a39fb691d",
+      "name": "CrouchPredictions",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 89,
+          "pnl": 33025.57248058489,
+          "vol": 10902994.673853
         }
       ]
     },
@@ -3616,9 +3557,48 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 93,
-          "pnl": 24804.674926324136,
-          "vol": 10678182.63098397
+          "rank": 90,
+          "pnl": 30577.475042361388,
+          "vol": 10696911.09410597
+        }
+      ]
+    },
+    {
+      "address": "0x2d6ac4f70307102ac46e9e6ded67f3838ddf8add",
+      "name": "GC-P",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 91,
+          "pnl": 20341.489339554086,
+          "vol": 10680145.272801012
+        }
+      ]
+    },
+    {
+      "address": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c",
+      "name": "1l2ihj34li12u34",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
+          "rank": 92,
+          "pnl": 402205.6971151439,
+          "vol": 10614382.375209
+        },
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 38,
+          "pnl": 461784.99455991527,
+          "vol": 2746738.049158001
         }
       ]
     },
@@ -3632,15 +3612,15 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 94,
-          "pnl": -67684.889935205,
-          "vol": 10652640.065861002
+          "rank": 93,
+          "pnl": -114125.37868609003,
+          "vol": 10612326.08685
         }
       ]
     },
     {
-      "address": "0x6d499f7b123c4460812e95ab49beba469871e00a",
-      "name": "babybells",
+      "address": "0xb9587c373c773d023f47c2f85a30b3d5bddcf513",
+      "name": "blue.birds",
       "xUsername": "",
       "verified": false,
       "profileImage": "",
@@ -3648,9 +3628,9 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
-          "rank": 95,
-          "pnl": 12744.277619356919,
-          "vol": 10595069.745995
+          "rank": 94,
+          "pnl": 59418.20481223003,
+          "vol": 10611422.052941963
         }
       ]
     },
@@ -3664,9 +3644,25 @@
         {
           "timePeriod": "MONTH",
           "orderBy": "VOL",
+          "rank": 95,
+          "pnl": -53043.11132699918,
+          "vol": 10603255.436872998
+        }
+      ]
+    },
+    {
+      "address": "0x3dfb153c197d4c19d3b31c1ecd2c7b6860eeabaf",
+      "name": "0x3DFb153c197D4C19D3B31c1ecD2c7B6860eeabAf-1722957908185",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "MONTH",
+          "orderBy": "VOL",
           "rank": 96,
-          "pnl": -84426.52622699924,
-          "vol": 10526826.586872999
+          "pnl": -556157.4986489883,
+          "vol": 10582651.282125004
         }
       ]
     },
@@ -3681,14 +3677,14 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 97,
-          "pnl": 128577.476455,
-          "vol": 10495107.486514997
+          "pnl": 108527.58560239295,
+          "vol": 10525204.532927996
         }
       ]
     },
     {
-      "address": "0x2d6ac4f70307102ac46e9e6ded67f3838ddf8add",
-      "name": "GC-P",
+      "address": "0xbe23032d56a012c531b372c7739bc1dbd4dfb587",
+      "name": "Moneymethod",
       "xUsername": "",
       "verified": false,
       "profileImage": "",
@@ -3697,14 +3693,14 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 98,
-          "pnl": 16913.29119860586,
-          "vol": 10443415.005235992
+          "pnl": -493653.9647380386,
+          "vol": 10490798.271025999
         }
       ]
     },
     {
-      "address": "0x1bc2900db79077f14d294dd24552020dfbe73391",
-      "name": "3.1415926535897932384626433832795028841971",
+      "address": "0x6d499f7b123c4460812e95ab49beba469871e00a",
+      "name": "babybells",
       "xUsername": "",
       "verified": false,
       "profileImage": "",
@@ -3713,14 +3709,14 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 99,
-          "pnl": -531741.3068250003,
-          "vol": 10432299.672827004
+          "pnl": 12575.247326157427,
+          "vol": 10459807.457924997
         }
       ]
     },
     {
-      "address": "0xa38a455bbdd4b68486548b7e19da99903f4f821d",
-      "name": "takeormake",
+      "address": "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c",
+      "name": "omnibus-076daa",
       "xUsername": "",
       "verified": false,
       "profileImage": "",
@@ -3729,8 +3725,15 @@
           "timePeriod": "MONTH",
           "orderBy": "VOL",
           "rank": 100,
-          "pnl": -248091.2670075165,
-          "vol": 10421748.073171
+          "pnl": -337364.516910736,
+          "vol": 10378940.24815699
+        },
+        {
+          "timePeriod": "ALL",
+          "orderBy": "PNL",
+          "rank": 83,
+          "pnl": 2016967.107895,
+          "vol": 186523409.67291546
         }
       ]
     },
@@ -3762,7 +3765,7 @@
           "orderBy": "PNL",
           "rank": 2,
           "pnl": 18482390.760618,
-          "vol": 1850584673.0643005
+          "vol": 1850584673.0642262
         }
       ]
     },
@@ -4097,8 +4100,8 @@
           "timePeriod": "ALL",
           "orderBy": "PNL",
           "rank": 26,
-          "pnl": 4788799.454231,
-          "vol": 158255419.3045744
+          "pnl": 4727758.040174,
+          "vol": 158411961.9101674
         }
       ]
     },
@@ -4241,8 +4244,8 @@
           "timePeriod": "ALL",
           "orderBy": "PNL",
           "rank": 36,
-          "pnl": 3984994.72344,
-          "vol": 234449736.60887173
+          "pnl": 3984968.351597,
+          "vol": 234528575.33887157
         }
       ]
     },
@@ -4272,7 +4275,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 38,
+          "rank": 39,
           "pnl": 3849969.127095,
           "vol": 27234791.505937
         }
@@ -4288,7 +4291,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 40,
+          "rank": 41,
           "pnl": 3742635.156563,
           "vol": 13750266.834776001
         }
@@ -4304,7 +4307,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 41,
+          "rank": 42,
           "pnl": 3668541.581105,
           "vol": 9413714.671942003
         }
@@ -4320,7 +4323,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 42,
+          "rank": 43,
           "pnl": 3648171.807925,
           "vol": 192646024.9352276
         }
@@ -4336,7 +4339,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 43,
+          "rank": 44,
           "pnl": 3547038.048434,
           "vol": 8005463.485681
         }
@@ -4352,7 +4355,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 44,
+          "rank": 45,
           "pnl": 3519362.71658,
           "vol": 85097753.73044707
         }
@@ -4368,7 +4371,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 45,
+          "rank": 46,
           "pnl": 3506887.736024,
           "vol": 28166736.980958
         }
@@ -4384,7 +4387,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 46,
+          "rank": 47,
           "pnl": 3468365.478546,
           "vol": 399249552.71258324
         }
@@ -4400,7 +4403,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 49,
+          "rank": 48,
           "pnl": 3321181.458669,
           "vol": 18556768.40156995
         }
@@ -4481,8 +4484,8 @@
           "timePeriod": "ALL",
           "orderBy": "PNL",
           "rank": 54,
-          "pnl": 2891290.588495,
-          "vol": 116324934.2208888
+          "pnl": 2888467.048242,
+          "vol": 116394995.03172977
         }
       ]
     },
@@ -4498,23 +4501,7 @@
           "orderBy": "PNL",
           "rank": 55,
           "pnl": 2829474.574318,
-          "vol": 1450520493.3340094
-        }
-      ]
-    },
-    {
-      "address": "0x36a3f17401e395ef4cb1b7f42bcdb8ab8e15fafb",
-      "name": "gfjoigfsjoigsjoi",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "ALL",
-          "orderBy": "PNL",
-          "rank": 56,
-          "pnl": 2746691.541078,
-          "vol": 22894560.046664998
+          "vol": 1450520493.3340154
         }
       ]
     },
@@ -4528,9 +4515,25 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
+          "rank": 56,
+          "pnl": 2791789.890352,
+          "vol": 134306627.915015
+        }
+      ]
+    },
+    {
+      "address": "0x36a3f17401e395ef4cb1b7f42bcdb8ab8e15fafb",
+      "name": "gfjoigfsjoigsjoi",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "ALL",
+          "orderBy": "PNL",
           "rank": 57,
-          "pnl": 2736794.985842,
-          "vol": 134207091.88137601
+          "pnl": 2746691.541078,
+          "vol": 22894560.046664998
         }
       ]
     },
@@ -4593,8 +4596,8 @@
           "timePeriod": "ALL",
           "orderBy": "PNL",
           "rank": 61,
-          "pnl": 2552074.824134,
-          "vol": 317720671.21378607
+          "pnl": 2551547.364569,
+          "vol": 317956662.29473317
         }
       ]
     },
@@ -4610,7 +4613,7 @@
           "orderBy": "PNL",
           "rank": 62,
           "pnl": 2477602.059469,
-          "vol": 260094861.63388726
+          "vol": 260094861.6338873
         }
       ]
     },
@@ -4624,7 +4627,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 64,
+          "rank": 63,
           "pnl": 2409113.158866,
           "vol": 15568025.775096994
         }
@@ -4640,9 +4643,9 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 65,
+          "rank": 64,
           "pnl": 2344151.422762,
-          "vol": 101268669.5346191
+          "vol": 101268669.53461908
         }
       ]
     },
@@ -4656,7 +4659,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 66,
+          "rank": 65,
           "pnl": 2324189.874504,
           "vol": 98142942.31250438
         }
@@ -4672,9 +4675,9 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 67,
+          "rank": 66,
           "pnl": 2311145.491821,
-          "vol": 504602745.92546344
+          "vol": 504602790.78545713
         }
       ]
     },
@@ -4688,7 +4691,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 68,
+          "rank": 67,
           "pnl": 2310857.929143,
           "vol": 14869434.037083017
         }
@@ -4704,7 +4707,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 69,
+          "rank": 68,
           "pnl": 2281697.576259,
           "vol": 120653916.22352731
         }
@@ -4727,22 +4730,6 @@
       ]
     },
     {
-      "address": "0x83720820a8aa6c3f20ad71850e7a1a17d16c5223",
-      "name": "Jsram",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "ALL",
-          "orderBy": "PNL",
-          "rank": 71,
-          "pnl": 2228556.166509999,
-          "vol": 77621647.65282816
-        }
-      ]
-    },
-    {
       "address": "0x8c0b024c17831a0dde038547b7e791ae6a0d7aa5",
       "name": "THEHIGHLIFE",
       "xUsername": "",
@@ -4753,8 +4740,8 @@
           "timePeriod": "ALL",
           "orderBy": "PNL",
           "rank": 72,
-          "pnl": 2222132.81028,
-          "vol": 95897816.27746396
+          "pnl": 2233450.297758,
+          "vol": 96024626.68586205
         }
       ]
     },
@@ -4784,7 +4771,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 76,
+          "rank": 75,
           "pnl": 2174904.0916839973,
           "vol": 57799088.221963845
         }
@@ -4800,7 +4787,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 77,
+          "rank": 76,
           "pnl": 2153801.969442,
           "vol": 98442572.7340713
         }
@@ -4816,7 +4803,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 79,
+          "rank": 77,
           "pnl": 2097480.476401,
           "vol": 5237151.235279997
         }
@@ -4832,7 +4819,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 80,
+          "rank": 78,
           "pnl": 2093362.982851,
           "vol": 3655046.602725004
         }
@@ -4848,7 +4835,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 81,
+          "rank": 79,
           "pnl": 2093219.175225,
           "vol": 13650894.241731998
         }
@@ -4864,25 +4851,9 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 82,
+          "rank": 80,
           "pnl": 2050432.672904,
-          "vol": 200578645.4125222
-        }
-      ]
-    },
-    {
-      "address": "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c",
-      "name": "omnibus-076daa",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "ALL",
-          "orderBy": "PNL",
-          "rank": 83,
-          "pnl": 2045068.743717,
-          "vol": 186217797.98418447
+          "vol": 200578645.4125223
         }
       ]
     },
@@ -4896,9 +4867,9 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 84,
-          "pnl": 2038969.100021,
-          "vol": 135797214.58683062
+          "rank": 81,
+          "pnl": 2036795.173548,
+          "vol": 135856766.7816137
         }
       ]
     },
@@ -4912,9 +4883,9 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 85,
-          "pnl": 2032204.624831,
-          "vol": 151217355.2360004
+          "rank": 82,
+          "pnl": 2032293.371229,
+          "vol": 151285818.77649128
         }
       ]
     },
@@ -4928,7 +4899,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 86,
+          "rank": 84,
           "pnl": 1994688.330419,
           "vol": 22475522.796766993
         }
@@ -4944,7 +4915,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 87,
+          "rank": 85,
           "pnl": 1991767.513465,
           "vol": 22184124.26408099
         }
@@ -4960,7 +4931,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 88,
+          "rank": 86,
           "pnl": 1963355.917805,
           "vol": 31098832.840419002
         }
@@ -4976,9 +4947,25 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 89,
+          "rank": 87,
           "pnl": 1950725.518019,
-          "vol": 53335727.314224
+          "vol": 53335727.314224005
+        }
+      ]
+    },
+    {
+      "address": "0x83720820a8aa6c3f20ad71850e7a1a17d16c5223",
+      "name": "Jsram",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "ALL",
+          "orderBy": "PNL",
+          "rank": 88,
+          "pnl": 1950644.560357999,
+          "vol": 77979531.72508821
         }
       ]
     },
@@ -5008,7 +4995,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 92,
+          "rank": 91,
           "pnl": 1854451.96565,
           "vol": 148678163.79155064
         }
@@ -5024,7 +5011,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 93,
+          "rank": 92,
           "pnl": 1849974.955234,
           "vol": 7016597.407319
         }
@@ -5040,7 +5027,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 94,
+          "rank": 93,
           "pnl": 1826971.362818,
           "vol": 45849716.23284202
         }
@@ -5056,7 +5043,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 95,
+          "rank": 94,
           "pnl": 1804584.624644,
           "vol": 4938242.256861002
         }
@@ -5072,7 +5059,7 @@
         {
           "timePeriod": "ALL",
           "orderBy": "PNL",
-          "rank": 96,
+          "rank": 95,
           "pnl": 1795764.949701,
           "vol": 27116007.477603994
         }
@@ -5121,8 +5108,8 @@
           "timePeriod": "ALL",
           "orderBy": "PNL",
           "rank": 99,
-          "pnl": 1753832.287092,
-          "vol": 38303100.260372
+          "pnl": 1756810.14895,
+          "vol": 38376019.154524
         }
       ]
     },
@@ -5138,7 +5125,7 @@
           "orderBy": "PNL",
           "rank": 100,
           "pnl": 1706687.005493,
-          "vol": 70796809.4046231
+          "vol": 70796809.404623
         }
       ]
     },
@@ -5152,9 +5139,9 @@
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 38,
-          "pnl": 452710.1530579999,
-          "vol": 1667982.908673
+          "rank": 39,
+          "pnl": 450153.3254647799,
+          "vol": 1778210.9854610001
         }
       ]
     },
@@ -5168,41 +5155,25 @@
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 42,
+          "rank": 41,
           "pnl": 407262.689516,
           "vol": 565961.974942
         }
       ]
     },
     {
-      "address": "0x8729e0f739075c2b1e9d3f9d43f9843368a2604c",
-      "name": "0x239FCC1D755F471Fb1aef4cf8C10Cc6711f605D4-1779887621745",
-      "xUsername": "",
+      "address": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+      "name": "skk1ch",
+      "xUsername": "skk1ch",
       "verified": false,
       "profileImage": "",
       "boards": [
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 72,
-          "pnl": 393998.739332,
-          "vol": 5456.057867000001
-        }
-      ]
-    },
-    {
-      "address": "0x26b5f9fe2ba8513f4b849a96095e88faa5754130",
-      "name": "0x8a0E30E91E75C910274B380aF6faE4f2241cF98E-1779887616574",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 73,
-          "pnl": 393997.2952030001,
-          "vol": 6820.414788999999
+          "rank": 43,
+          "pnl": 395831.176376809,
+          "vol": 1485402.3799900003
         }
       ]
     },
@@ -5216,9 +5187,9 @@
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 82,
-          "pnl": 393766.190118,
-          "vol": 7420.6113000000005
+          "rank": 77,
+          "pnl": 391366.24834000005,
+          "vol": 6739.6914719999995
         }
       ]
     },
@@ -5232,25 +5203,9 @@
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 84,
-          "pnl": 393614.260892,
-          "vol": 5297.805211
-        }
-      ]
-    },
-    {
-      "address": "0x226d001c9526fe130d1de5f2598c2cdd3b00c037",
-      "name": "0x59576D1DC39B6481DFC3104Cd273A0218d360647-1779887644112",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 86,
-          "pnl": 393596.56344199996,
-          "vol": 4484.031814999999
+          "rank": 81,
+          "pnl": 391151.24084,
+          "vol": 4959.745899
         }
       ]
     },
@@ -5264,9 +5219,57 @@
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
+          "rank": 82,
+          "pnl": 391112.501645,
+          "vol": 4586.158334000001
+        }
+      ]
+    },
+    {
+      "address": "0x26b5f9fe2ba8513f4b849a96095e88faa5754130",
+      "name": "0x8a0E30E91E75C910274B380aF6faE4f2241cF98E-1779887616574",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 83,
+          "pnl": 391110.72075100004,
+          "vol": 6273.886839000001
+        }
+      ]
+    },
+    {
+      "address": "0x8729e0f739075c2b1e9d3f9d43f9843368a2604c",
+      "name": "0x239FCC1D755F471Fb1aef4cf8C10Cc6711f605D4-1779887621745",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 84,
+          "pnl": 391088.83737,
+          "vol": 6250.087377
+        }
+      ]
+    },
+    {
+      "address": "0x226d001c9526fe130d1de5f2598c2cdd3b00c037",
+      "name": "0x59576D1DC39B6481DFC3104Cd273A0218d360647-1779887644112",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
           "rank": 87,
-          "pnl": 393566.427444,
-          "vol": 4357.759645
+          "pnl": 390954.70000099996,
+          "vol": 4715.975982000001
         }
       ]
     },
@@ -5280,25 +5283,9 @@
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 90,
-          "pnl": 393365.776879,
-          "vol": 4201.178457
-        }
-      ]
-    },
-    {
-      "address": "0x1a2d7da8bff8ddb529db03ffa5855a86d5f829c5",
-      "name": "0x560296e891A691ADdBfDBa2795f97b48c0391b1d-1779887606309",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
           "rank": 91,
-          "pnl": 393320.16784199997,
-          "vol": 9586.458928999997
+          "pnl": 390655.81976800004,
+          "vol": 4324.670676000001
         }
       ]
     },
@@ -5312,9 +5299,9 @@
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 93,
-          "pnl": 391869.793361,
-          "vol": 3257.5485670000016
+          "rank": 94,
+          "pnl": 389266.232176,
+          "vol": 3287.691376
         }
       ]
     },
@@ -5328,25 +5315,9 @@
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 94,
-          "pnl": 386914.49169199995,
-          "vol": 3156.9942530000003
-        }
-      ]
-    },
-    {
-      "address": "0x2dbc3447e4e999e389cc43a8bc5c441fd36858fa",
-      "name": "0x5819dCa48a7780612fCBBFdeC7D9554C1a491E29-1779887659503",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
           "rank": 95,
-          "pnl": 382598.93351,
-          "vol": 2641.44346
+          "pnl": 384366.7209189999,
+          "vol": 3198.065838
         }
       ]
     },
@@ -5361,8 +5332,24 @@
           "timePeriod": "WEEK",
           "orderBy": "PNL",
           "rank": 96,
-          "pnl": 380511.60408955143,
+          "pnl": 380516.73966303293,
           "vol": 0
+        }
+      ]
+    },
+    {
+      "address": "0x2dbc3447e4e999e389cc43a8bc5c441fd36858fa",
+      "name": "0x5819dCa48a7780612fCBBFdeC7D9554C1a491E29-1779887659503",
+      "xUsername": "",
+      "verified": false,
+      "profileImage": "",
+      "boards": [
+        {
+          "timePeriod": "WEEK",
+          "orderBy": "PNL",
+          "rank": 97,
+          "pnl": 379782.371924,
+          "vol": 3015.6435300000003
         }
       ]
     },
@@ -5376,9 +5363,9 @@
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 97,
-          "pnl": 378689.608747,
-          "vol": 3017.6359589999997
+          "rank": 99,
+          "pnl": 375558.676344,
+          "vol": 2922.268839
         }
       ]
     },
@@ -5392,41 +5379,9 @@
         {
           "timePeriod": "WEEK",
           "orderBy": "PNL",
-          "rank": 98,
-          "pnl": 374570.432448,
-          "vol": 2610.037772
-        }
-      ]
-    },
-    {
-      "address": "0xdad7a29cab03729ff203e638b6a2382b79f030b1",
-      "name": "0xB84d79d75d2c7B9a2803740F7C02E9B30EB56bAA-1779887677072",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
-          "rank": 99,
-          "pnl": 366581.795204,
-          "vol": 1521.0693310000001
-        }
-      ]
-    },
-    {
-      "address": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
-      "name": "juice-fruit",
-      "xUsername": "",
-      "verified": false,
-      "profileImage": "",
-      "boards": [
-        {
-          "timePeriod": "WEEK",
-          "orderBy": "PNL",
           "rank": 100,
-          "pnl": 364503.1069170001,
-          "vol": 3133275.658404
+          "pnl": 371701.423528,
+          "vol": 3302.6195390000007
         }
       ]
     }
