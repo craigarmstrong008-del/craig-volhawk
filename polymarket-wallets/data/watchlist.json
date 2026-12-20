@@ -1,37 +1,31 @@
 {
-  "generatedAt": 1797682684,
+  "generatedAt": 1797769561,
   "rankedOnDays": 45,
   "strategies": {
     "top20": [
       {
         "address": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
         "name": "Flaznorp",
-        "pnl": 5040155.10489,
-        "tradesPerDay": 495.06666666666666
-      },
-      {
-        "address": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-        "name": "VirIntrepidus",
-        "pnl": 2813883.502000001,
-        "tradesPerDay": 164.51111111111112
+        "pnl": 5093198.358212,
+        "tradesPerDay": 484.44444444444446
       },
       {
         "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
         "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-        "pnl": 2641838.096100999,
-        "tradesPerDay": 529.9555555555555
+        "pnl": 3297803.5080089998,
+        "tradesPerDay": 530.2444444444444
       },
       {
-        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-        "name": "fantasy7788",
-        "pnl": 2379034.821313,
-        "tradesPerDay": 30.77777777777778
+        "address": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+        "name": "VirIntrepidus",
+        "pnl": 3190753.0536000016,
+        "tradesPerDay": 174.2
       },
       {
         "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
         "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-        "pnl": 2206551.19785,
-        "tradesPerDay": 11
+        "pnl": 2170858.8347199997,
+        "tradesPerDay": 11.2
       },
       {
         "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
@@ -42,32 +36,44 @@
       {
         "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
         "name": "Robloxlegend2008",
-        "pnl": 1852698.175693,
-        "tradesPerDay": 540.2888888888889
-      },
-      {
-        "address": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
-        "name": "GetsOnBase",
-        "pnl": 1805168.8598999998,
-        "tradesPerDay": 53.422222222222224
-      },
-      {
-        "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
-        "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
-        "pnl": 1303650.896674,
-        "tradesPerDay": 359.55555555555554
+        "pnl": 1624845.9153769999,
+        "tradesPerDay": 539.9777777777778
       },
       {
         "address": "0xe40ecff63ec661d218a86c048186ac83389a9770",
         "name": "lllllllIlll",
-        "pnl": 1253455.976207,
-        "tradesPerDay": 315.26666666666665
+        "pnl": 1549115.817938,
+        "tradesPerDay": 314.77777777777777
+      },
+      {
+        "address": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+        "name": "skk1ch",
+        "pnl": 1413920.197404,
+        "tradesPerDay": 54.75555555555555
+      },
+      {
+        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+        "name": "fantasy7788",
+        "pnl": 1394027.3293680002,
+        "tradesPerDay": 32.22222222222222
+      },
+      {
+        "address": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
+        "name": "GetsOnBase",
+        "pnl": 1374600.545676,
+        "tradesPerDay": 51.51111111111111
+      },
+      {
+        "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+        "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
+        "pnl": 1233699.83935,
+        "tradesPerDay": 354.6
       },
       {
         "address": "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc",
         "name": "Po1yamory",
-        "pnl": 1176378.022503,
-        "tradesPerDay": 295.97777777777776
+        "pnl": 1199604.548613,
+        "tradesPerDay": 276.1111111111111
       },
       {
         "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
@@ -76,72 +82,60 @@
         "tradesPerDay": 12.6
       },
       {
-        "address": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-        "name": "skk1ch",
-        "pnl": 1125209.5824970002,
-        "tradesPerDay": 38.8
-      },
-      {
-        "address": "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08",
-        "name": "pleaseletmealone",
-        "pnl": 1076270.4224000033,
-        "tradesPerDay": 396.68888888888887
-      },
-      {
-        "address": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
-        "name": "keeptheblueflagflyinghigh",
-        "pnl": 1022713.5193110001,
-        "tradesPerDay": 503.15555555555557
-      },
-      {
-        "address": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-        "name": "justwins",
-        "pnl": 1006569.220492,
-        "tradesPerDay": 152.55555555555554
+        "address": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+        "name": "surfandturf",
+        "pnl": 1137805.473945,
+        "tradesPerDay": 275.4888888888889
       },
       {
         "address": "0x1524177ecf66c7102c78d02df860fe8b9f2a61e1",
         "name": "haiyoushui",
-        "pnl": 991101.8725999988,
-        "tradesPerDay": 460.46666666666664
+        "pnl": 1014556.3948999986,
+        "tradesPerDay": 455.6666666666667
       },
       {
-        "address": "0x0f6f76ced62a911bccef92f50faaff143854d977",
-        "name": "totoro3miyazaki",
-        "pnl": 893713.6100600001,
-        "tradesPerDay": 10.533333333333333
+        "address": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+        "name": "justwins",
+        "pnl": 1003530.676233,
+        "tradesPerDay": 149.75555555555556
       },
       {
-        "address": "0x13d95965cda650390fce572d53da417368b49d81",
-        "name": "fg383dgjdflk2",
-        "pnl": 837235.7167,
-        "tradesPerDay": 152.3111111111111
+        "address": "0xee00ba338c59557141789b127927a55f5cc5cea1",
+        "name": "S-Works",
+        "pnl": 835326.345592,
+        "tradesPerDay": 138.24444444444444
       },
       {
-        "address": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-        "name": "surfandturf",
-        "pnl": 836033.634709,
-        "tradesPerDay": 280.4
+        "address": "0xe015b5a2a299167be835a2fd1e86f09c49e06ffd",
+        "name": "nOnKYS",
+        "pnl": 808099.1814230001,
+        "tradesPerDay": 199.35555555555555
+      },
+      {
+        "address": "0x604e4efb0c81d75f75e7d9159cc6d85330aeb90a",
+        "name": "tms1234124",
+        "pnl": 735297.7197,
+        "tradesPerDay": 21.955555555555556
+      },
+      {
+        "address": "0x67542c3219b37fd1610aad290676ff91cdbfe3bc",
+        "name": "gmpm2",
+        "pnl": 731894.6711329999,
+        "tradesPerDay": 127.86666666666666
       }
     ],
     "slow20": [
       {
         "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
         "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-        "pnl": 2206551.19785,
-        "tradesPerDay": 11
+        "pnl": 2170858.8347199997,
+        "tradesPerDay": 11.2
       },
       {
         "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
         "name": "0x1a5c09d9a082aAF2A543b1Fc7bCE36c41dD8a375-1774116788380",
         "pnl": 1158236.412616,
         "tradesPerDay": 12.6
-      },
-      {
-        "address": "0x0f6f76ced62a911bccef92f50faaff143854d977",
-        "name": "totoro3miyazaki",
-        "pnl": 893713.6100600001,
-        "tradesPerDay": 10.533333333333333
       },
       {
         "address": "0xb320a88b354b77e5d6e26580b82105c976141acb",
@@ -152,76 +146,58 @@
       {
         "address": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
         "name": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-        "pnl": 548431.3055999998,
-        "tradesPerDay": 8.422222222222222
-      },
-      {
-        "address": "0x3c98f5c4398a64fb6fa7555d545f539127de1201",
-        "name": "yummyosprey8472",
-        "pnl": 413939.75600000005,
-        "tradesPerDay": 15.88888888888889
-      },
-      {
-        "address": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
-        "name": "Mentallyillgambld",
-        "pnl": 403275.045959,
-        "tradesPerDay": 6.222222222222222
-      },
-      {
-        "address": "0x9e7296fc4776144f60db9a5943ff2051696599c4",
-        "name": "carlos484",
-        "pnl": 150703.736931,
-        "tradesPerDay": 7.844444444444444
+        "pnl": 558766.6061999998,
+        "tradesPerDay": 9.177777777777777
       },
       {
         "address": "0xeaab5847277e54bac3b3c63d4306f08208fdb786",
         "name": "0xEaab5847277E54bAC3b3c63d4306F08208Fdb786-1795660926723",
-        "pnl": 124373.23290000172,
-        "tradesPerDay": 0.1111111111111111
+        "pnl": 139334.03770000054,
+        "tradesPerDay": 0.08888888888888889
       },
       {
-        "address": "0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748",
-        "name": "3edmond.dantes",
-        "pnl": 56775.819326000055,
-        "tradesPerDay": 18.822222222222223
+        "address": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
+        "name": "Mentallyillgambld",
+        "pnl": 93992.90916500008,
+        "tradesPerDay": 7.622222222222222
+      },
+      {
+        "address": "0x0f6f76ced62a911bccef92f50faaff143854d977",
+        "name": "totoro3miyazaki",
+        "pnl": 20064.594890999957,
+        "tradesPerDay": 10.177777777777777
       },
       {
         "address": "0x629c2844d5c0e36774a67fe10dcd43ca31a76c01",
         "name": "CoffeeDespiser",
-        "pnl": 11389.551345,
-        "tradesPerDay": 12.422222222222222
+        "pnl": 3388.877809999998,
+        "tradesPerDay": 10.755555555555556
       }
     ],
     "consensus": [
       {
         "address": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
         "name": "Flaznorp",
-        "pnl": 5040155.10489,
-        "tradesPerDay": 495.06666666666666
-      },
-      {
-        "address": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-        "name": "VirIntrepidus",
-        "pnl": 2813883.502000001,
-        "tradesPerDay": 164.51111111111112
+        "pnl": 5093198.358212,
+        "tradesPerDay": 484.44444444444446
       },
       {
         "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
         "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-        "pnl": 2641838.096100999,
-        "tradesPerDay": 529.9555555555555
+        "pnl": 3297803.5080089998,
+        "tradesPerDay": 530.2444444444444
       },
       {
-        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-        "name": "fantasy7788",
-        "pnl": 2379034.821313,
-        "tradesPerDay": 30.77777777777778
+        "address": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+        "name": "VirIntrepidus",
+        "pnl": 3190753.0536000016,
+        "tradesPerDay": 174.2
       },
       {
         "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
         "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-        "pnl": 2206551.19785,
-        "tradesPerDay": 11
+        "pnl": 2170858.8347199997,
+        "tradesPerDay": 11.2
       },
       {
         "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
@@ -232,32 +208,44 @@
       {
         "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
         "name": "Robloxlegend2008",
-        "pnl": 1852698.175693,
-        "tradesPerDay": 540.2888888888889
-      },
-      {
-        "address": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
-        "name": "GetsOnBase",
-        "pnl": 1805168.8598999998,
-        "tradesPerDay": 53.422222222222224
-      },
-      {
-        "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
-        "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
-        "pnl": 1303650.896674,
-        "tradesPerDay": 359.55555555555554
+        "pnl": 1624845.9153769999,
+        "tradesPerDay": 539.9777777777778
       },
       {
         "address": "0xe40ecff63ec661d218a86c048186ac83389a9770",
         "name": "lllllllIlll",
-        "pnl": 1253455.976207,
-        "tradesPerDay": 315.26666666666665
+        "pnl": 1549115.817938,
+        "tradesPerDay": 314.77777777777777
+      },
+      {
+        "address": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+        "name": "skk1ch",
+        "pnl": 1413920.197404,
+        "tradesPerDay": 54.75555555555555
+      },
+      {
+        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+        "name": "fantasy7788",
+        "pnl": 1394027.3293680002,
+        "tradesPerDay": 32.22222222222222
+      },
+      {
+        "address": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
+        "name": "GetsOnBase",
+        "pnl": 1374600.545676,
+        "tradesPerDay": 51.51111111111111
+      },
+      {
+        "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+        "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
+        "pnl": 1233699.83935,
+        "tradesPerDay": 354.6
       },
       {
         "address": "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc",
         "name": "Po1yamory",
-        "pnl": 1176378.022503,
-        "tradesPerDay": 295.97777777777776
+        "pnl": 1199604.548613,
+        "tradesPerDay": 276.1111111111111
       },
       {
         "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
@@ -266,76 +254,52 @@
         "tradesPerDay": 12.6
       },
       {
-        "address": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-        "name": "skk1ch",
-        "pnl": 1125209.5824970002,
-        "tradesPerDay": 38.8
-      },
-      {
-        "address": "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08",
-        "name": "pleaseletmealone",
-        "pnl": 1076270.4224000033,
-        "tradesPerDay": 396.68888888888887
-      },
-      {
-        "address": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
-        "name": "keeptheblueflagflyinghigh",
-        "pnl": 1022713.5193110001,
-        "tradesPerDay": 503.15555555555557
-      },
-      {
-        "address": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-        "name": "justwins",
-        "pnl": 1006569.220492,
-        "tradesPerDay": 152.55555555555554
+        "address": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+        "name": "surfandturf",
+        "pnl": 1137805.473945,
+        "tradesPerDay": 275.4888888888889
       },
       {
         "address": "0x1524177ecf66c7102c78d02df860fe8b9f2a61e1",
         "name": "haiyoushui",
-        "pnl": 991101.8725999988,
-        "tradesPerDay": 460.46666666666664
+        "pnl": 1014556.3948999986,
+        "tradesPerDay": 455.6666666666667
       },
       {
-        "address": "0x0f6f76ced62a911bccef92f50faaff143854d977",
-        "name": "totoro3miyazaki",
-        "pnl": 893713.6100600001,
-        "tradesPerDay": 10.533333333333333
-      },
-      {
-        "address": "0x13d95965cda650390fce572d53da417368b49d81",
-        "name": "fg383dgjdflk2",
-        "pnl": 837235.7167,
-        "tradesPerDay": 152.3111111111111
-      },
-      {
-        "address": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-        "name": "surfandturf",
-        "pnl": 836033.634709,
-        "tradesPerDay": 280.4
+        "address": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+        "name": "justwins",
+        "pnl": 1003530.676233,
+        "tradesPerDay": 149.75555555555556
       },
       {
         "address": "0xee00ba338c59557141789b127927a55f5cc5cea1",
         "name": "S-Works",
-        "pnl": 817141.3303830004,
-        "tradesPerDay": 138.2888888888889
+        "pnl": 835326.345592,
+        "tradesPerDay": 138.24444444444444
       },
       {
-        "address": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
-        "name": "chubbytoro",
-        "pnl": 764474.353889,
-        "tradesPerDay": 229.64444444444445
+        "address": "0xe015b5a2a299167be835a2fd1e86f09c49e06ffd",
+        "name": "nOnKYS",
+        "pnl": 808099.1814230001,
+        "tradesPerDay": 199.35555555555555
       },
       {
-        "address": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
-        "name": "cosmicxbt",
-        "pnl": 749105.2478949999,
-        "tradesPerDay": 30.244444444444444
+        "address": "0x604e4efb0c81d75f75e7d9159cc6d85330aeb90a",
+        "name": "tms1234124",
+        "pnl": 735297.7197,
+        "tradesPerDay": 21.955555555555556
       },
       {
         "address": "0x67542c3219b37fd1610aad290676ff91cdbfe3bc",
         "name": "gmpm2",
-        "pnl": 742660.2708299998,
-        "tradesPerDay": 127.13333333333334
+        "pnl": 731894.6711329999,
+        "tradesPerDay": 127.86666666666666
+      },
+      {
+        "address": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
+        "name": "cosmicxbt",
+        "pnl": 718613.041156,
+        "tradesPerDay": 30.533333333333335
       },
       {
         "address": "0xb320a88b354b77e5d6e26580b82105c976141acb",
@@ -344,186 +308,198 @@
         "tradesPerDay": 16.22222222222222
       },
       {
+        "address": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
+        "name": "keeptheblueflagflyinghigh",
+        "pnl": 669415.6675379999,
+        "tradesPerDay": 502.6666666666667
+      },
+      {
         "address": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
         "name": "sinasinner",
-        "pnl": 556838.3043549999,
-        "tradesPerDay": 39.4
+        "pnl": 595655.387923,
+        "tradesPerDay": 45.44444444444444
+      },
+      {
+        "address": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
+        "name": "juice-fruit",
+        "pnl": 560276.024657,
+        "tradesPerDay": 25.333333333333332
       },
       {
         "address": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
         "name": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-        "pnl": 548431.3055999998,
-        "tradesPerDay": 8.422222222222222
+        "pnl": 558766.6061999998,
+        "tradesPerDay": 9.177777777777777
       },
       {
         "address": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
         "name": "HomeRunHazard",
-        "pnl": 517457.9704689998,
-        "tradesPerDay": 493.75555555555553
-      },
-      {
-        "address": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
-        "name": "ndb1",
-        "pnl": 497220.4392919997,
-        "tradesPerDay": 44.24444444444445
-      },
-      {
-        "address": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-        "name": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-        "pnl": 494407.21799000027,
-        "tradesPerDay": 201.6
-      },
-      {
-        "address": "0xdc41c39b95453c943174f369926018f6963bdd7e",
-        "name": "nigiri99",
-        "pnl": 436699.4222609999,
-        "tradesPerDay": 483.5777777777778
-      },
-      {
-        "address": "0xe015b5a2a299167be835a2fd1e86f09c49e06ffd",
-        "name": "nOnKYS",
-        "pnl": 423328.427111,
-        "tradesPerDay": 200.4
-      },
-      {
-        "address": "0x3c98f5c4398a64fb6fa7555d545f539127de1201",
-        "name": "yummyosprey8472",
-        "pnl": 413939.75600000005,
-        "tradesPerDay": 15.88888888888889
-      },
-      {
-        "address": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
-        "name": "Mentallyillgambld",
-        "pnl": 403275.045959,
-        "tradesPerDay": 6.222222222222222
+        "pnl": 545230.5205170005,
+        "tradesPerDay": 489.97777777777776
       },
       {
         "address": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
         "name": "CUTJALENHURTS",
-        "pnl": 380848.4042179999,
-        "tradesPerDay": 220.9111111111111
+        "pnl": 484156.95663699997,
+        "tradesPerDay": 222.73333333333332
       },
       {
-        "address": "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029",
-        "name": "primm",
-        "pnl": 377523.9870160003,
-        "tradesPerDay": 378.1777777777778
+        "address": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+        "name": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+        "pnl": 481458.4587999997,
+        "tradesPerDay": 199.95555555555555
       },
       {
-        "address": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
-        "name": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
-        "pnl": 376924.88106499997,
-        "tradesPerDay": 119.4888888888889
-      },
-      {
-        "address": "0x120640a1deffe6b53e291eba74acf1dbe8274528",
-        "name": "trinity1248",
-        "pnl": 369204.35852800007,
-        "tradesPerDay": 358.1111111111111
-      },
-      {
-        "address": "0xed446954680979932092e970b443e6ae61e34f76",
-        "name": "iii252",
-        "pnl": 363661.331492,
-        "tradesPerDay": 530.2444444444444
-      },
-      {
-        "address": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
-        "name": "LightParadox",
-        "pnl": 358234.207324,
-        "tradesPerDay": 473.1333333333333
-      },
-      {
-        "address": "0xe5b70fd855af9258d9463992e4f1ed7987905ee3",
-        "name": "Mikal25",
-        "pnl": 347424.31191899994,
-        "tradesPerDay": 145.77777777777777
-      },
-      {
-        "address": "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
-        "name": "0x228B8d11EBa89BF1c554f8879a9293B7106DaF4c-1765442354872",
-        "pnl": 334045.06313499995,
-        "tradesPerDay": 480.8888888888889
+        "address": "0xdc41c39b95453c943174f369926018f6963bdd7e",
+        "name": "nigiri99",
+        "pnl": 445904.1218399999,
+        "tradesPerDay": 486.75555555555553
       },
       {
         "address": "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
         "name": "Venusian",
-        "pnl": 326683.01122700004,
-        "tradesPerDay": 478.1777777777778
+        "pnl": 442035.854238,
+        "tradesPerDay": 477.0444444444444
       },
       {
-        "address": "0x496121ba250d47b62c2d84b3414a99aeeacade13",
-        "name": "Anon455",
-        "pnl": 322882.01602800004,
-        "tradesPerDay": 459.5777777777778
+        "address": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+        "name": "chubbytoro",
+        "pnl": 441143.20549200004,
+        "tradesPerDay": 230.42222222222222
       },
       {
-        "address": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
-        "name": "MadridTime",
-        "pnl": 312055.77237099997,
-        "tradesPerDay": 474.97777777777776
-      },
-      {
-        "address": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
-        "name": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
-        "pnl": 305043.643451,
-        "tradesPerDay": 497.73333333333335
+        "address": "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08",
+        "name": "pleaseletmealone",
+        "pnl": 428506.42451599997,
+        "tradesPerDay": 399.46666666666664
       },
       {
         "address": "0xd218e474776403a330142299f7796e8ba32eb5c9",
         "name": "cigarettes",
-        "pnl": 298236.890944,
-        "tradesPerDay": 444
+        "pnl": 428355.997667,
+        "tradesPerDay": 446.6222222222222
+      },
+      {
+        "address": "0xed446954680979932092e970b443e6ae61e34f76",
+        "name": "iii252",
+        "pnl": 398795.407613,
+        "tradesPerDay": 530.2888888888889
+      },
+      {
+        "address": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
+        "name": "LightParadox",
+        "pnl": 391743.072885,
+        "tradesPerDay": 474.3777777777778
+      },
+      {
+        "address": "0x120640a1deffe6b53e291eba74acf1dbe8274528",
+        "name": "trinity1248",
+        "pnl": 376810.01399099996,
+        "tradesPerDay": 365.97777777777776
+      },
+      {
+        "address": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+        "name": "ndb1",
+        "pnl": 351750.70265700016,
+        "tradesPerDay": 44.17777777777778
+      },
+      {
+        "address": "0xe5b70fd855af9258d9463992e4f1ed7987905ee3",
+        "name": "Mikal25",
+        "pnl": 346914.90108,
+        "tradesPerDay": 144.82222222222222
+      },
+      {
+        "address": "0x496121ba250d47b62c2d84b3414a99aeeacade13",
+        "name": "Anon455",
+        "pnl": 335421.55354,
+        "tradesPerDay": 460.2
+      },
+      {
+        "address": "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
+        "name": "0x228B8d11EBa89BF1c554f8879a9293B7106DaF4c-1765442354872",
+        "pnl": 329727.5245719999,
+        "tradesPerDay": 487.53333333333336
+      },
+      {
+        "address": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
+        "name": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
+        "pnl": 328097.224286,
+        "tradesPerDay": 110.93333333333334
+      },
+      {
+        "address": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
+        "name": "MadridTime",
+        "pnl": 301968.140773,
+        "tradesPerDay": 474.4222222222222
+      },
+      {
+        "address": "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029",
+        "name": "primm",
+        "pnl": 288772.5371039999,
+        "tradesPerDay": 371.68888888888887
       },
       {
         "address": "0x4ebc2722adc772bde8680792d0a6fdf15499a33d",
         "name": "aaaa298",
-        "pnl": 261368.49099700002,
-        "tradesPerDay": 303.4222222222222
+        "pnl": 285861.39940700005,
+        "tradesPerDay": 311.7111111111111
       },
       {
-        "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-        "name": "elmcap2",
-        "pnl": 236274.26809899975,
-        "tradesPerDay": 157.4
+        "address": "0x49f268b2bf6a036aecc080958cf7b1af5759506a",
+        "name": "crazyoddslover",
+        "pnl": 254609.83336999998,
+        "tradesPerDay": 32.2
       },
       {
-        "address": "0x0c0e270cf879583d6a0142fc817e05b768d0434e",
-        "name": "The Spirit of Ukraine>UMA",
-        "pnl": 231137.26635800023,
-        "tradesPerDay": 178.2
+        "address": "0x4d6ef7033e3e332ba584882d09070b3abe755cfd",
+        "name": "fantasy8877",
+        "pnl": 241116.904139,
+        "tradesPerDay": 127.26666666666667
+      },
+      {
+        "address": "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a",
+        "name": "Limousin",
+        "pnl": 238035.08927500003,
+        "tradesPerDay": 475.77777777777777
+      },
+      {
+        "address": "0x6d3c5bd13984b2de47c3a88ddc455309aab3d294",
+        "name": "VeryLucky888",
+        "pnl": 237268.98291599995,
+        "tradesPerDay": 485.06666666666666
+      },
+      {
+        "address": "0xb53b9dce5924480d6ceecbb27a385b2408e07df5",
+        "name": "greendesk002",
+        "pnl": 234913.94100000008,
+        "tradesPerDay": 363.26666666666665
       }
     ],
     "consensus4": [
       {
         "address": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
         "name": "Flaznorp",
-        "pnl": 5040155.10489,
-        "tradesPerDay": 495.06666666666666
-      },
-      {
-        "address": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-        "name": "VirIntrepidus",
-        "pnl": 2813883.502000001,
-        "tradesPerDay": 164.51111111111112
+        "pnl": 5093198.358212,
+        "tradesPerDay": 484.44444444444446
       },
       {
         "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
         "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-        "pnl": 2641838.096100999,
-        "tradesPerDay": 529.9555555555555
+        "pnl": 3297803.5080089998,
+        "tradesPerDay": 530.2444444444444
       },
       {
-        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-        "name": "fantasy7788",
-        "pnl": 2379034.821313,
-        "tradesPerDay": 30.77777777777778
+        "address": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+        "name": "VirIntrepidus",
+        "pnl": 3190753.0536000016,
+        "tradesPerDay": 174.2
       },
       {
         "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
         "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-        "pnl": 2206551.19785,
-        "tradesPerDay": 11
+        "pnl": 2170858.8347199997,
+        "tradesPerDay": 11.2
       },
       {
         "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
@@ -534,32 +510,44 @@
       {
         "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
         "name": "Robloxlegend2008",
-        "pnl": 1852698.175693,
-        "tradesPerDay": 540.2888888888889
-      },
-      {
-        "address": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
-        "name": "GetsOnBase",
-        "pnl": 1805168.8598999998,
-        "tradesPerDay": 53.422222222222224
-      },
-      {
-        "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
-        "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
-        "pnl": 1303650.896674,
-        "tradesPerDay": 359.55555555555554
+        "pnl": 1624845.9153769999,
+        "tradesPerDay": 539.9777777777778
       },
       {
         "address": "0xe40ecff63ec661d218a86c048186ac83389a9770",
         "name": "lllllllIlll",
-        "pnl": 1253455.976207,
-        "tradesPerDay": 315.26666666666665
+        "pnl": 1549115.817938,
+        "tradesPerDay": 314.77777777777777
+      },
+      {
+        "address": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+        "name": "skk1ch",
+        "pnl": 1413920.197404,
+        "tradesPerDay": 54.75555555555555
+      },
+      {
+        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+        "name": "fantasy7788",
+        "pnl": 1394027.3293680002,
+        "tradesPerDay": 32.22222222222222
+      },
+      {
+        "address": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
+        "name": "GetsOnBase",
+        "pnl": 1374600.545676,
+        "tradesPerDay": 51.51111111111111
+      },
+      {
+        "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+        "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
+        "pnl": 1233699.83935,
+        "tradesPerDay": 354.6
       },
       {
         "address": "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc",
         "name": "Po1yamory",
-        "pnl": 1176378.022503,
-        "tradesPerDay": 295.97777777777776
+        "pnl": 1199604.548613,
+        "tradesPerDay": 276.1111111111111
       },
       {
         "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
@@ -568,76 +556,52 @@
         "tradesPerDay": 12.6
       },
       {
-        "address": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-        "name": "skk1ch",
-        "pnl": 1125209.5824970002,
-        "tradesPerDay": 38.8
-      },
-      {
-        "address": "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08",
-        "name": "pleaseletmealone",
-        "pnl": 1076270.4224000033,
-        "tradesPerDay": 396.68888888888887
-      },
-      {
-        "address": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
-        "name": "keeptheblueflagflyinghigh",
-        "pnl": 1022713.5193110001,
-        "tradesPerDay": 503.15555555555557
-      },
-      {
-        "address": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-        "name": "justwins",
-        "pnl": 1006569.220492,
-        "tradesPerDay": 152.55555555555554
+        "address": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+        "name": "surfandturf",
+        "pnl": 1137805.473945,
+        "tradesPerDay": 275.4888888888889
       },
       {
         "address": "0x1524177ecf66c7102c78d02df860fe8b9f2a61e1",
         "name": "haiyoushui",
-        "pnl": 991101.8725999988,
-        "tradesPerDay": 460.46666666666664
+        "pnl": 1014556.3948999986,
+        "tradesPerDay": 455.6666666666667
       },
       {
-        "address": "0x0f6f76ced62a911bccef92f50faaff143854d977",
-        "name": "totoro3miyazaki",
-        "pnl": 893713.6100600001,
-        "tradesPerDay": 10.533333333333333
-      },
-      {
-        "address": "0x13d95965cda650390fce572d53da417368b49d81",
-        "name": "fg383dgjdflk2",
-        "pnl": 837235.7167,
-        "tradesPerDay": 152.3111111111111
-      },
-      {
-        "address": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-        "name": "surfandturf",
-        "pnl": 836033.634709,
-        "tradesPerDay": 280.4
+        "address": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+        "name": "justwins",
+        "pnl": 1003530.676233,
+        "tradesPerDay": 149.75555555555556
       },
       {
         "address": "0xee00ba338c59557141789b127927a55f5cc5cea1",
         "name": "S-Works",
-        "pnl": 817141.3303830004,
-        "tradesPerDay": 138.2888888888889
+        "pnl": 835326.345592,
+        "tradesPerDay": 138.24444444444444
       },
       {
-        "address": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
-        "name": "chubbytoro",
-        "pnl": 764474.353889,
-        "tradesPerDay": 229.64444444444445
+        "address": "0xe015b5a2a299167be835a2fd1e86f09c49e06ffd",
+        "name": "nOnKYS",
+        "pnl": 808099.1814230001,
+        "tradesPerDay": 199.35555555555555
       },
       {
-        "address": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
-        "name": "cosmicxbt",
-        "pnl": 749105.2478949999,
-        "tradesPerDay": 30.244444444444444
+        "address": "0x604e4efb0c81d75f75e7d9159cc6d85330aeb90a",
+        "name": "tms1234124",
+        "pnl": 735297.7197,
+        "tradesPerDay": 21.955555555555556
       },
       {
         "address": "0x67542c3219b37fd1610aad290676ff91cdbfe3bc",
         "name": "gmpm2",
-        "pnl": 742660.2708299998,
-        "tradesPerDay": 127.13333333333334
+        "pnl": 731894.6711329999,
+        "tradesPerDay": 127.86666666666666
+      },
+      {
+        "address": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
+        "name": "cosmicxbt",
+        "pnl": 718613.041156,
+        "tradesPerDay": 30.533333333333335
       },
       {
         "address": "0xb320a88b354b77e5d6e26580b82105c976141acb",
@@ -646,186 +610,198 @@
         "tradesPerDay": 16.22222222222222
       },
       {
+        "address": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
+        "name": "keeptheblueflagflyinghigh",
+        "pnl": 669415.6675379999,
+        "tradesPerDay": 502.6666666666667
+      },
+      {
         "address": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
         "name": "sinasinner",
-        "pnl": 556838.3043549999,
-        "tradesPerDay": 39.4
+        "pnl": 595655.387923,
+        "tradesPerDay": 45.44444444444444
+      },
+      {
+        "address": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
+        "name": "juice-fruit",
+        "pnl": 560276.024657,
+        "tradesPerDay": 25.333333333333332
       },
       {
         "address": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
         "name": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-        "pnl": 548431.3055999998,
-        "tradesPerDay": 8.422222222222222
+        "pnl": 558766.6061999998,
+        "tradesPerDay": 9.177777777777777
       },
       {
         "address": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
         "name": "HomeRunHazard",
-        "pnl": 517457.9704689998,
-        "tradesPerDay": 493.75555555555553
-      },
-      {
-        "address": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
-        "name": "ndb1",
-        "pnl": 497220.4392919997,
-        "tradesPerDay": 44.24444444444445
-      },
-      {
-        "address": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-        "name": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-        "pnl": 494407.21799000027,
-        "tradesPerDay": 201.6
-      },
-      {
-        "address": "0xdc41c39b95453c943174f369926018f6963bdd7e",
-        "name": "nigiri99",
-        "pnl": 436699.4222609999,
-        "tradesPerDay": 483.5777777777778
-      },
-      {
-        "address": "0xe015b5a2a299167be835a2fd1e86f09c49e06ffd",
-        "name": "nOnKYS",
-        "pnl": 423328.427111,
-        "tradesPerDay": 200.4
-      },
-      {
-        "address": "0x3c98f5c4398a64fb6fa7555d545f539127de1201",
-        "name": "yummyosprey8472",
-        "pnl": 413939.75600000005,
-        "tradesPerDay": 15.88888888888889
-      },
-      {
-        "address": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
-        "name": "Mentallyillgambld",
-        "pnl": 403275.045959,
-        "tradesPerDay": 6.222222222222222
+        "pnl": 545230.5205170005,
+        "tradesPerDay": 489.97777777777776
       },
       {
         "address": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
         "name": "CUTJALENHURTS",
-        "pnl": 380848.4042179999,
-        "tradesPerDay": 220.9111111111111
+        "pnl": 484156.95663699997,
+        "tradesPerDay": 222.73333333333332
       },
       {
-        "address": "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029",
-        "name": "primm",
-        "pnl": 377523.9870160003,
-        "tradesPerDay": 378.1777777777778
+        "address": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+        "name": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+        "pnl": 481458.4587999997,
+        "tradesPerDay": 199.95555555555555
       },
       {
-        "address": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
-        "name": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
-        "pnl": 376924.88106499997,
-        "tradesPerDay": 119.4888888888889
-      },
-      {
-        "address": "0x120640a1deffe6b53e291eba74acf1dbe8274528",
-        "name": "trinity1248",
-        "pnl": 369204.35852800007,
-        "tradesPerDay": 358.1111111111111
-      },
-      {
-        "address": "0xed446954680979932092e970b443e6ae61e34f76",
-        "name": "iii252",
-        "pnl": 363661.331492,
-        "tradesPerDay": 530.2444444444444
-      },
-      {
-        "address": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
-        "name": "LightParadox",
-        "pnl": 358234.207324,
-        "tradesPerDay": 473.1333333333333
-      },
-      {
-        "address": "0xe5b70fd855af9258d9463992e4f1ed7987905ee3",
-        "name": "Mikal25",
-        "pnl": 347424.31191899994,
-        "tradesPerDay": 145.77777777777777
-      },
-      {
-        "address": "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
-        "name": "0x228B8d11EBa89BF1c554f8879a9293B7106DaF4c-1765442354872",
-        "pnl": 334045.06313499995,
-        "tradesPerDay": 480.8888888888889
+        "address": "0xdc41c39b95453c943174f369926018f6963bdd7e",
+        "name": "nigiri99",
+        "pnl": 445904.1218399999,
+        "tradesPerDay": 486.75555555555553
       },
       {
         "address": "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
         "name": "Venusian",
-        "pnl": 326683.01122700004,
-        "tradesPerDay": 478.1777777777778
+        "pnl": 442035.854238,
+        "tradesPerDay": 477.0444444444444
       },
       {
-        "address": "0x496121ba250d47b62c2d84b3414a99aeeacade13",
-        "name": "Anon455",
-        "pnl": 322882.01602800004,
-        "tradesPerDay": 459.5777777777778
+        "address": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+        "name": "chubbytoro",
+        "pnl": 441143.20549200004,
+        "tradesPerDay": 230.42222222222222
       },
       {
-        "address": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
-        "name": "MadridTime",
-        "pnl": 312055.77237099997,
-        "tradesPerDay": 474.97777777777776
-      },
-      {
-        "address": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
-        "name": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
-        "pnl": 305043.643451,
-        "tradesPerDay": 497.73333333333335
+        "address": "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08",
+        "name": "pleaseletmealone",
+        "pnl": 428506.42451599997,
+        "tradesPerDay": 399.46666666666664
       },
       {
         "address": "0xd218e474776403a330142299f7796e8ba32eb5c9",
         "name": "cigarettes",
-        "pnl": 298236.890944,
-        "tradesPerDay": 444
+        "pnl": 428355.997667,
+        "tradesPerDay": 446.6222222222222
+      },
+      {
+        "address": "0xed446954680979932092e970b443e6ae61e34f76",
+        "name": "iii252",
+        "pnl": 398795.407613,
+        "tradesPerDay": 530.2888888888889
+      },
+      {
+        "address": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
+        "name": "LightParadox",
+        "pnl": 391743.072885,
+        "tradesPerDay": 474.3777777777778
+      },
+      {
+        "address": "0x120640a1deffe6b53e291eba74acf1dbe8274528",
+        "name": "trinity1248",
+        "pnl": 376810.01399099996,
+        "tradesPerDay": 365.97777777777776
+      },
+      {
+        "address": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+        "name": "ndb1",
+        "pnl": 351750.70265700016,
+        "tradesPerDay": 44.17777777777778
+      },
+      {
+        "address": "0xe5b70fd855af9258d9463992e4f1ed7987905ee3",
+        "name": "Mikal25",
+        "pnl": 346914.90108,
+        "tradesPerDay": 144.82222222222222
+      },
+      {
+        "address": "0x496121ba250d47b62c2d84b3414a99aeeacade13",
+        "name": "Anon455",
+        "pnl": 335421.55354,
+        "tradesPerDay": 460.2
+      },
+      {
+        "address": "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
+        "name": "0x228B8d11EBa89BF1c554f8879a9293B7106DaF4c-1765442354872",
+        "pnl": 329727.5245719999,
+        "tradesPerDay": 487.53333333333336
+      },
+      {
+        "address": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
+        "name": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
+        "pnl": 328097.224286,
+        "tradesPerDay": 110.93333333333334
+      },
+      {
+        "address": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
+        "name": "MadridTime",
+        "pnl": 301968.140773,
+        "tradesPerDay": 474.4222222222222
+      },
+      {
+        "address": "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029",
+        "name": "primm",
+        "pnl": 288772.5371039999,
+        "tradesPerDay": 371.68888888888887
       },
       {
         "address": "0x4ebc2722adc772bde8680792d0a6fdf15499a33d",
         "name": "aaaa298",
-        "pnl": 261368.49099700002,
-        "tradesPerDay": 303.4222222222222
+        "pnl": 285861.39940700005,
+        "tradesPerDay": 311.7111111111111
       },
       {
-        "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-        "name": "elmcap2",
-        "pnl": 236274.26809899975,
-        "tradesPerDay": 157.4
+        "address": "0x49f268b2bf6a036aecc080958cf7b1af5759506a",
+        "name": "crazyoddslover",
+        "pnl": 254609.83336999998,
+        "tradesPerDay": 32.2
       },
       {
-        "address": "0x0c0e270cf879583d6a0142fc817e05b768d0434e",
-        "name": "The Spirit of Ukraine>UMA",
-        "pnl": 231137.26635800023,
-        "tradesPerDay": 178.2
+        "address": "0x4d6ef7033e3e332ba584882d09070b3abe755cfd",
+        "name": "fantasy8877",
+        "pnl": 241116.904139,
+        "tradesPerDay": 127.26666666666667
+      },
+      {
+        "address": "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a",
+        "name": "Limousin",
+        "pnl": 238035.08927500003,
+        "tradesPerDay": 475.77777777777777
+      },
+      {
+        "address": "0x6d3c5bd13984b2de47c3a88ddc455309aab3d294",
+        "name": "VeryLucky888",
+        "pnl": 237268.98291599995,
+        "tradesPerDay": 485.06666666666666
+      },
+      {
+        "address": "0xb53b9dce5924480d6ceecbb27a385b2408e07df5",
+        "name": "greendesk002",
+        "pnl": 234913.94100000008,
+        "tradesPerDay": 363.26666666666665
       }
     ],
     "consensus-raw": [
       {
         "address": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
         "name": "Flaznorp",
-        "pnl": 5040155.10489,
-        "tradesPerDay": 495.06666666666666
-      },
-      {
-        "address": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-        "name": "VirIntrepidus",
-        "pnl": 2813883.502000001,
-        "tradesPerDay": 164.51111111111112
+        "pnl": 5093198.358212,
+        "tradesPerDay": 484.44444444444446
       },
       {
         "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
         "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-        "pnl": 2641838.096100999,
-        "tradesPerDay": 529.9555555555555
+        "pnl": 3297803.5080089998,
+        "tradesPerDay": 530.2444444444444
       },
       {
-        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-        "name": "fantasy7788",
-        "pnl": 2379034.821313,
-        "tradesPerDay": 30.77777777777778
+        "address": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+        "name": "VirIntrepidus",
+        "pnl": 3190753.0536000016,
+        "tradesPerDay": 174.2
       },
       {
         "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
         "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-        "pnl": 2206551.19785,
-        "tradesPerDay": 11
+        "pnl": 2170858.8347199997,
+        "tradesPerDay": 11.2
       },
       {
         "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
@@ -836,32 +812,44 @@
       {
         "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
         "name": "Robloxlegend2008",
-        "pnl": 1852698.175693,
-        "tradesPerDay": 540.2888888888889
-      },
-      {
-        "address": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
-        "name": "GetsOnBase",
-        "pnl": 1805168.8598999998,
-        "tradesPerDay": 53.422222222222224
-      },
-      {
-        "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
-        "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
-        "pnl": 1303650.896674,
-        "tradesPerDay": 359.55555555555554
+        "pnl": 1624845.9153769999,
+        "tradesPerDay": 539.9777777777778
       },
       {
         "address": "0xe40ecff63ec661d218a86c048186ac83389a9770",
         "name": "lllllllIlll",
-        "pnl": 1253455.976207,
-        "tradesPerDay": 315.26666666666665
+        "pnl": 1549115.817938,
+        "tradesPerDay": 314.77777777777777
+      },
+      {
+        "address": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+        "name": "skk1ch",
+        "pnl": 1413920.197404,
+        "tradesPerDay": 54.75555555555555
+      },
+      {
+        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+        "name": "fantasy7788",
+        "pnl": 1394027.3293680002,
+        "tradesPerDay": 32.22222222222222
+      },
+      {
+        "address": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
+        "name": "GetsOnBase",
+        "pnl": 1374600.545676,
+        "tradesPerDay": 51.51111111111111
+      },
+      {
+        "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+        "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
+        "pnl": 1233699.83935,
+        "tradesPerDay": 354.6
       },
       {
         "address": "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc",
         "name": "Po1yamory",
-        "pnl": 1176378.022503,
-        "tradesPerDay": 295.97777777777776
+        "pnl": 1199604.548613,
+        "tradesPerDay": 276.1111111111111
       },
       {
         "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
@@ -870,76 +858,52 @@
         "tradesPerDay": 12.6
       },
       {
-        "address": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-        "name": "skk1ch",
-        "pnl": 1125209.5824970002,
-        "tradesPerDay": 38.8
-      },
-      {
-        "address": "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08",
-        "name": "pleaseletmealone",
-        "pnl": 1076270.4224000033,
-        "tradesPerDay": 396.68888888888887
-      },
-      {
-        "address": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
-        "name": "keeptheblueflagflyinghigh",
-        "pnl": 1022713.5193110001,
-        "tradesPerDay": 503.15555555555557
-      },
-      {
-        "address": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-        "name": "justwins",
-        "pnl": 1006569.220492,
-        "tradesPerDay": 152.55555555555554
+        "address": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+        "name": "surfandturf",
+        "pnl": 1137805.473945,
+        "tradesPerDay": 275.4888888888889
       },
       {
         "address": "0x1524177ecf66c7102c78d02df860fe8b9f2a61e1",
         "name": "haiyoushui",
-        "pnl": 991101.8725999988,
-        "tradesPerDay": 460.46666666666664
+        "pnl": 1014556.3948999986,
+        "tradesPerDay": 455.6666666666667
       },
       {
-        "address": "0x0f6f76ced62a911bccef92f50faaff143854d977",
-        "name": "totoro3miyazaki",
-        "pnl": 893713.6100600001,
-        "tradesPerDay": 10.533333333333333
-      },
-      {
-        "address": "0x13d95965cda650390fce572d53da417368b49d81",
-        "name": "fg383dgjdflk2",
-        "pnl": 837235.7167,
-        "tradesPerDay": 152.3111111111111
-      },
-      {
-        "address": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-        "name": "surfandturf",
-        "pnl": 836033.634709,
-        "tradesPerDay": 280.4
+        "address": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+        "name": "justwins",
+        "pnl": 1003530.676233,
+        "tradesPerDay": 149.75555555555556
       },
       {
         "address": "0xee00ba338c59557141789b127927a55f5cc5cea1",
         "name": "S-Works",
-        "pnl": 817141.3303830004,
-        "tradesPerDay": 138.2888888888889
+        "pnl": 835326.345592,
+        "tradesPerDay": 138.24444444444444
       },
       {
-        "address": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
-        "name": "chubbytoro",
-        "pnl": 764474.353889,
-        "tradesPerDay": 229.64444444444445
+        "address": "0xe015b5a2a299167be835a2fd1e86f09c49e06ffd",
+        "name": "nOnKYS",
+        "pnl": 808099.1814230001,
+        "tradesPerDay": 199.35555555555555
       },
       {
-        "address": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
-        "name": "cosmicxbt",
-        "pnl": 749105.2478949999,
-        "tradesPerDay": 30.244444444444444
+        "address": "0x604e4efb0c81d75f75e7d9159cc6d85330aeb90a",
+        "name": "tms1234124",
+        "pnl": 735297.7197,
+        "tradesPerDay": 21.955555555555556
       },
       {
         "address": "0x67542c3219b37fd1610aad290676ff91cdbfe3bc",
         "name": "gmpm2",
-        "pnl": 742660.2708299998,
-        "tradesPerDay": 127.13333333333334
+        "pnl": 731894.6711329999,
+        "tradesPerDay": 127.86666666666666
+      },
+      {
+        "address": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
+        "name": "cosmicxbt",
+        "pnl": 718613.041156,
+        "tradesPerDay": 30.533333333333335
       },
       {
         "address": "0xb320a88b354b77e5d6e26580b82105c976141acb",
@@ -948,276 +912,294 @@
         "tradesPerDay": 16.22222222222222
       },
       {
+        "address": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
+        "name": "keeptheblueflagflyinghigh",
+        "pnl": 669415.6675379999,
+        "tradesPerDay": 502.6666666666667
+      },
+      {
         "address": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
         "name": "sinasinner",
-        "pnl": 556838.3043549999,
-        "tradesPerDay": 39.4
+        "pnl": 595655.387923,
+        "tradesPerDay": 45.44444444444444
+      },
+      {
+        "address": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
+        "name": "juice-fruit",
+        "pnl": 560276.024657,
+        "tradesPerDay": 25.333333333333332
       },
       {
         "address": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
         "name": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-        "pnl": 548431.3055999998,
-        "tradesPerDay": 8.422222222222222
+        "pnl": 558766.6061999998,
+        "tradesPerDay": 9.177777777777777
       },
       {
         "address": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
         "name": "HomeRunHazard",
-        "pnl": 517457.9704689998,
-        "tradesPerDay": 493.75555555555553
-      },
-      {
-        "address": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
-        "name": "ndb1",
-        "pnl": 497220.4392919997,
-        "tradesPerDay": 44.24444444444445
-      },
-      {
-        "address": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-        "name": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-        "pnl": 494407.21799000027,
-        "tradesPerDay": 201.6
-      },
-      {
-        "address": "0xdc41c39b95453c943174f369926018f6963bdd7e",
-        "name": "nigiri99",
-        "pnl": 436699.4222609999,
-        "tradesPerDay": 483.5777777777778
-      },
-      {
-        "address": "0xe015b5a2a299167be835a2fd1e86f09c49e06ffd",
-        "name": "nOnKYS",
-        "pnl": 423328.427111,
-        "tradesPerDay": 200.4
-      },
-      {
-        "address": "0x3c98f5c4398a64fb6fa7555d545f539127de1201",
-        "name": "yummyosprey8472",
-        "pnl": 413939.75600000005,
-        "tradesPerDay": 15.88888888888889
-      },
-      {
-        "address": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
-        "name": "Mentallyillgambld",
-        "pnl": 403275.045959,
-        "tradesPerDay": 6.222222222222222
+        "pnl": 545230.5205170005,
+        "tradesPerDay": 489.97777777777776
       },
       {
         "address": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
         "name": "CUTJALENHURTS",
-        "pnl": 380848.4042179999,
-        "tradesPerDay": 220.9111111111111
+        "pnl": 484156.95663699997,
+        "tradesPerDay": 222.73333333333332
       },
       {
-        "address": "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029",
-        "name": "primm",
-        "pnl": 377523.9870160003,
-        "tradesPerDay": 378.1777777777778
+        "address": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+        "name": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+        "pnl": 481458.4587999997,
+        "tradesPerDay": 199.95555555555555
       },
       {
-        "address": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
-        "name": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
-        "pnl": 376924.88106499997,
-        "tradesPerDay": 119.4888888888889
-      },
-      {
-        "address": "0x120640a1deffe6b53e291eba74acf1dbe8274528",
-        "name": "trinity1248",
-        "pnl": 369204.35852800007,
-        "tradesPerDay": 358.1111111111111
-      },
-      {
-        "address": "0xed446954680979932092e970b443e6ae61e34f76",
-        "name": "iii252",
-        "pnl": 363661.331492,
-        "tradesPerDay": 530.2444444444444
-      },
-      {
-        "address": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
-        "name": "LightParadox",
-        "pnl": 358234.207324,
-        "tradesPerDay": 473.1333333333333
-      },
-      {
-        "address": "0xe5b70fd855af9258d9463992e4f1ed7987905ee3",
-        "name": "Mikal25",
-        "pnl": 347424.31191899994,
-        "tradesPerDay": 145.77777777777777
-      },
-      {
-        "address": "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
-        "name": "0x228B8d11EBa89BF1c554f8879a9293B7106DaF4c-1765442354872",
-        "pnl": 334045.06313499995,
-        "tradesPerDay": 480.8888888888889
+        "address": "0xdc41c39b95453c943174f369926018f6963bdd7e",
+        "name": "nigiri99",
+        "pnl": 445904.1218399999,
+        "tradesPerDay": 486.75555555555553
       },
       {
         "address": "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
         "name": "Venusian",
-        "pnl": 326683.01122700004,
-        "tradesPerDay": 478.1777777777778
+        "pnl": 442035.854238,
+        "tradesPerDay": 477.0444444444444
       },
       {
-        "address": "0x496121ba250d47b62c2d84b3414a99aeeacade13",
-        "name": "Anon455",
-        "pnl": 322882.01602800004,
-        "tradesPerDay": 459.5777777777778
+        "address": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+        "name": "chubbytoro",
+        "pnl": 441143.20549200004,
+        "tradesPerDay": 230.42222222222222
       },
       {
-        "address": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
-        "name": "MadridTime",
-        "pnl": 312055.77237099997,
-        "tradesPerDay": 474.97777777777776
-      },
-      {
-        "address": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
-        "name": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
-        "pnl": 305043.643451,
-        "tradesPerDay": 497.73333333333335
+        "address": "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08",
+        "name": "pleaseletmealone",
+        "pnl": 428506.42451599997,
+        "tradesPerDay": 399.46666666666664
       },
       {
         "address": "0xd218e474776403a330142299f7796e8ba32eb5c9",
         "name": "cigarettes",
-        "pnl": 298236.890944,
-        "tradesPerDay": 444
+        "pnl": 428355.997667,
+        "tradesPerDay": 446.6222222222222
+      },
+      {
+        "address": "0xed446954680979932092e970b443e6ae61e34f76",
+        "name": "iii252",
+        "pnl": 398795.407613,
+        "tradesPerDay": 530.2888888888889
+      },
+      {
+        "address": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
+        "name": "LightParadox",
+        "pnl": 391743.072885,
+        "tradesPerDay": 474.3777777777778
+      },
+      {
+        "address": "0x120640a1deffe6b53e291eba74acf1dbe8274528",
+        "name": "trinity1248",
+        "pnl": 376810.01399099996,
+        "tradesPerDay": 365.97777777777776
+      },
+      {
+        "address": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+        "name": "ndb1",
+        "pnl": 351750.70265700016,
+        "tradesPerDay": 44.17777777777778
+      },
+      {
+        "address": "0xe5b70fd855af9258d9463992e4f1ed7987905ee3",
+        "name": "Mikal25",
+        "pnl": 346914.90108,
+        "tradesPerDay": 144.82222222222222
+      },
+      {
+        "address": "0x496121ba250d47b62c2d84b3414a99aeeacade13",
+        "name": "Anon455",
+        "pnl": 335421.55354,
+        "tradesPerDay": 460.2
+      },
+      {
+        "address": "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
+        "name": "0x228B8d11EBa89BF1c554f8879a9293B7106DaF4c-1765442354872",
+        "pnl": 329727.5245719999,
+        "tradesPerDay": 487.53333333333336
+      },
+      {
+        "address": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
+        "name": "0x2b9653d5e0a68b4867eacfa26cfa04c3802831b1",
+        "pnl": 328097.224286,
+        "tradesPerDay": 110.93333333333334
+      },
+      {
+        "address": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
+        "name": "MadridTime",
+        "pnl": 301968.140773,
+        "tradesPerDay": 474.4222222222222
+      },
+      {
+        "address": "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029",
+        "name": "primm",
+        "pnl": 288772.5371039999,
+        "tradesPerDay": 371.68888888888887
       },
       {
         "address": "0x4ebc2722adc772bde8680792d0a6fdf15499a33d",
         "name": "aaaa298",
-        "pnl": 261368.49099700002,
-        "tradesPerDay": 303.4222222222222
+        "pnl": 285861.39940700005,
+        "tradesPerDay": 311.7111111111111
       },
       {
-        "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-        "name": "elmcap2",
-        "pnl": 236274.26809899975,
-        "tradesPerDay": 157.4
+        "address": "0x49f268b2bf6a036aecc080958cf7b1af5759506a",
+        "name": "crazyoddslover",
+        "pnl": 254609.83336999998,
+        "tradesPerDay": 32.2
       },
       {
-        "address": "0x0c0e270cf879583d6a0142fc817e05b768d0434e",
-        "name": "The Spirit of Ukraine>UMA",
-        "pnl": 231137.26635800023,
-        "tradesPerDay": 178.2
+        "address": "0x4d6ef7033e3e332ba584882d09070b3abe755cfd",
+        "name": "fantasy8877",
+        "pnl": 241116.904139,
+        "tradesPerDay": 127.26666666666667
+      },
+      {
+        "address": "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a",
+        "name": "Limousin",
+        "pnl": 238035.08927500003,
+        "tradesPerDay": 475.77777777777777
+      },
+      {
+        "address": "0x6d3c5bd13984b2de47c3a88ddc455309aab3d294",
+        "name": "VeryLucky888",
+        "pnl": 237268.98291599995,
+        "tradesPerDay": 485.06666666666666
+      },
+      {
+        "address": "0xb53b9dce5924480d6ceecbb27a385b2408e07df5",
+        "name": "greendesk002",
+        "pnl": 234913.94100000008,
+        "tradesPerDay": 363.26666666666665
       }
     ],
     "fade20": [
       {
-        "address": "0x07db5765beba17be154cbfbd6324a15f3c81fa4f",
-        "name": "PLACEYOURBETS123",
-        "pnl": -354404.977433,
-        "tradesPerDay": 327.97777777777776
-      },
-      {
-        "address": "0xc9bfc7986767173b4f1c3fc9b2c6b255fc7381c0",
-        "name": "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
-        "pnl": -363259.17775500007,
-        "tradesPerDay": 336.9111111111111
-      },
-      {
-        "address": "0x83720820a8aa6c3f20ad71850e7a1a17d16c5223",
-        "name": "Jsram",
-        "pnl": -389065.0414809999,
-        "tradesPerDay": 155.24444444444444
-      },
-      {
-        "address": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-        "name": "Multicoloured-Serf",
-        "pnl": -472999.933213,
-        "tradesPerDay": 516.4222222222222
+        "address": "0x291de54f32a3ee495ff0c624fa9bfeca23451f97",
+        "name": "bobobobooo",
+        "pnl": -236866.26853800006,
+        "tradesPerDay": 84.22222222222223
       },
       {
         "address": "0x1610db79f753a80207e1d66716be9e91e627ae49",
         "name": "NS13",
-        "pnl": -525446.157694,
-        "tradesPerDay": 226.73333333333332
+        "pnl": -245496.53464000003,
+        "tradesPerDay": 223.8
       },
       {
-        "address": "0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6",
-        "name": "suntori",
-        "pnl": -528244.9073150009,
-        "tradesPerDay": 489.35555555555555
+        "address": "0xccd81fbd3395dc43a0531f8484b21c2462daf4de",
+        "name": "0F62",
+        "pnl": -330698.91441900004,
+        "tradesPerDay": 251.77777777777777
       },
       {
-        "address": "0xa42715de4684e50955b6a36807b7d95e5ab27c1d",
-        "name": "hydra1248",
-        "pnl": -528708.5677499999,
-        "tradesPerDay": 448.6222222222222
+        "address": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+        "name": "Multicoloured-Serf",
+        "pnl": -359033.98349899997,
+        "tradesPerDay": 516.6888888888889
       },
       {
-        "address": "0x9e3ed7b661a903fc97afcf49e0f014ebe869f882",
-        "name": "0x9e3ed7b661a903fc97afcf49e0f014ebe869f882-1783406009396",
-        "pnl": -571119.839166,
-        "tradesPerDay": 448.02222222222224
-      },
-      {
-        "address": "0x1bc2900db79077f14d294dd24552020dfbe73391",
-        "name": "3.1415926535897932384626433832795028841971",
-        "pnl": -580607.1607,
-        "tradesPerDay": 39.68888888888889
-      },
-      {
-        "address": "0xbe23032d56a012c531b372c7739bc1dbd4dfb587",
-        "name": "Moneymethod",
-        "pnl": -614201.8431650001,
-        "tradesPerDay": 31.57777777777778
-      },
-      {
-        "address": "0x5b6331e7ff0831a3fe2ed12004747db1a9c911a4",
-        "name": "neutralwave23",
-        "pnl": -627310.824891,
-        "tradesPerDay": 490.22222222222223
+        "address": "0x83720820a8aa6c3f20ad71850e7a1a17d16c5223",
+        "name": "Jsram",
+        "pnl": -393820.82026199996,
+        "tradesPerDay": 151.86666666666667
       },
       {
         "address": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
         "name": "e46m3",
-        "pnl": -746235.3304260001,
-        "tradesPerDay": 227.2888888888889
+        "pnl": -446745.88040600007,
+        "tradesPerDay": 228.0222222222222
       },
       {
-        "address": "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c",
-        "name": "omnibus-076daa",
-        "pnl": -887968.0366270002,
-        "tradesPerDay": 448.06666666666666
+        "address": "0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6",
+        "name": "suntori",
+        "pnl": -504520.33189100027,
+        "tradesPerDay": 492.4888888888889
+      },
+      {
+        "address": "0x5b6331e7ff0831a3fe2ed12004747db1a9c911a4",
+        "name": "neutralwave23",
+        "pnl": -535930.7990610003,
+        "tradesPerDay": 489.68888888888887
+      },
+      {
+        "address": "0x9e3ed7b661a903fc97afcf49e0f014ebe869f882",
+        "name": "0x9e3ed7b661a903fc97afcf49e0f014ebe869f882-1783406009396",
+        "pnl": -578675.6433500005,
+        "tradesPerDay": 450.84444444444443
+      },
+      {
+        "address": "0xa42715de4684e50955b6a36807b7d95e5ab27c1d",
+        "name": "hydra1248",
+        "pnl": -649750.8332169999,
+        "tradesPerDay": 443.1111111111111
       },
       {
         "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
         "name": "Sassy-Bucket",
-        "pnl": -1085505.4452060005,
-        "tradesPerDay": 72.64444444444445
+        "pnl": -795981.8404329997,
+        "tradesPerDay": 73.97777777777777
       },
       {
-        "address": "0xebfdb8164f0e0748818d6c7a9ac85a323267fd63",
-        "name": "robustmst",
-        "pnl": -1377571.447323,
-        "tradesPerDay": 33.24444444444445
+        "address": "0xbe23032d56a012c531b372c7739bc1dbd4dfb587",
+        "name": "Moneymethod",
+        "pnl": -885784.6772040001,
+        "tradesPerDay": 30.22222222222222
+      },
+      {
+        "address": "0x9b89ef1f344d3e17b37ccdff3bccf62d04f04244",
+        "name": "Woaifacai",
+        "pnl": -904852.464962,
+        "tradesPerDay": 68.6
+      },
+      {
+        "address": "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c",
+        "name": "omnibus-076daa",
+        "pnl": -1038742.6723740003,
+        "tradesPerDay": 447.15555555555557
       },
       {
         "address": "0xbc43c8bfbc4d77c2fc9011adad38ba43b88996d3",
         "name": "0xBc43c8bfBC4d77c2FC9011adaD38Ba43b88996d3-1765231687816",
-        "pnl": -1395118.966662,
-        "tradesPerDay": 276.2
+        "pnl": -1327349.759293,
+        "tradesPerDay": 282.0444444444444
+      },
+      {
+        "address": "0xebfdb8164f0e0748818d6c7a9ac85a323267fd63",
+        "name": "robustmst",
+        "pnl": -1437610.96778,
+        "tradesPerDay": 32.84444444444444
       },
       {
         "address": "0x88a6c8e00c4752a8c70d24025fa781fa046a7e77",
         "name": "999585",
-        "pnl": -1984285.9475770001,
-        "tradesPerDay": 180.3111111111111
-      },
-      {
-        "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
-        "name": "mooseborzoi",
-        "pnl": -2470324.75385,
-        "tradesPerDay": 507.26666666666665
+        "pnl": -2107477.403642,
+        "tradesPerDay": 178.4
       },
       {
         "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
         "name": "BreakTheBank",
-        "pnl": -4298316.344638,
-        "tradesPerDay": 546.2444444444444
+        "pnl": -2344431.1817960013,
+        "tradesPerDay": 546.1555555555556
+      },
+      {
+        "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+        "name": "mooseborzoi",
+        "pnl": -2379996.536653001,
+        "tradesPerDay": 504.2
       },
       {
         "address": "0x549b491ac7f6a675b56ff0a261d147daa73ac0ae",
         "name": "reality6969",
-        "pnl": -5328252.156571,
-        "tradesPerDay": 550.4666666666667
+        "pnl": -5450794.848563,
+        "tradesPerDay": 550.4444444444445
       }
     ]
   }
